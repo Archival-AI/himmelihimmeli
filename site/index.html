@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A himmeli from the archives</title>
+<meta name="claude:search" content="An interactive 3D straw himmeli ornament, a large open octahedron with smaller pieces hanging from its corners, where glowing pieces stand for archival photographs of himmelis found in Finnish museum collections. Click a glowing piece to open a popup with the archive photograph, the outline of the himmeli found in it, and its photographer, institution, date and licence. Higher pieces are older finds, from 1913 at the top to 2006 below. A holiday greeting from Onto and an archive timeline in one.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Questrial&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet and warm, a winter evening in a Finnish farmhouse; respectful of the archive
+   IDEA: a real straw himmeli hanging from the ceiling, uneven as hand-made ones are, older finds hanging higher
+   PICTURE: the 3D himmeli fills the first screen, swaying and turning, findings glowing softly like candlelit straw
+   COLOUR and TYPE: spruce-night ground, straw gold, lingonberry red; Questrial throughout
+   LAYOUT: scene is the first screen with the Onto mark and title in its upper air, timeline along its foot; findings, method and credits below */
+:root{color-scheme:light dark;--bg:light-dark(#f3f0e8,#0d1915);--ink:light-dark(#1f1b16,#ece6d8);--mute:light-dark(#615a4e,#aaa393);--line:light-dark(#dcd3c2,#25352f);--card:light-dark(#fffdf7,#12231e);--red:light-dark(#c2189b,#ff7be0);--night:#0b1714;--straw:#ff7be0}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Questrial,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:400;line-height:1.08;text-wrap:balance;margin:0;letter-spacing:-.01em}
+a{color:inherit}button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--straw);outline-offset:3px}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.logo{display:block;width:var(--lw,150px);aspect-ratio:712/86;background:currentColor;-webkit-mask:var(--logo) center/contain no-repeat;mask:var(--logo) center/contain no-repeat}
+:root{--logo:url(data:image/png;base64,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)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#stage{position:relative;height:100svh;min-height:600px;max-height:1100px;background:var(--night);color:#efe8d8;overflow:hidden}
+#scene{position:absolute;inset:0}
+#scene canvas{display:block;width:100%;height:100%;touch-action:none}
+#load{position:absolute;inset:0;display:grid;place-items:center;color:#b9b19d;font-size:15px;pointer-events:none;transition:opacity .6s}
+#stage.ready #load{opacity:0}
+.toplogo{position:absolute;top:clamp(20px,4vw,44px);left:max(5vw,16px);z-index:2;color:#ff7be0}
+.intro{position:absolute;top:44%;transform:translateY(-50%);left:max(5vw,16px);max-width:min(540px,90vw);z-index:2;pointer-events:none}
+.intro h1{font-size:clamp(40px,5.2vw,74px);color:#f6efdf;letter-spacing:-.02em}
+.intro p{margin:18px 0 0;color:#d6cfbc;font-size:clamp(16px,1.35vw,19px);max-width:34ch;text-shadow:0 1px 12px #07100d}
+#tags{position:absolute;inset:0;pointer-events:none;z-index:1}
+.tag{position:absolute;left:0;top:0;font-size:13px;color:#1b140a;background:#ff7be0;white-space:nowrap;padding:2px 8px;border-radius:9px;opacity:0;transition:opacity .2s}
+.tag.u{background:#d6e6ff}.tag.on{opacity:1}
+@media(max-width:999px){.intro{top:clamp(64px,12vw,96px);transform:none}}@media(max-width:600px){.intro p{font-size:15px;margin-top:10px}#stage{min-height:740px}}
+</style>
+<section id="stage" aria-label="Interactive himmeli">
+  <div id="scene"></div>
+  <div id="load">Hanging the himmeli…</div>
+  <div id="tags"></div>
+  <a class="logo toplogo" href="#findings" aria-label="Onto" style="--lw:clamp(120px,14vw,170px)"></a>
+  <div class="intro">
+    <h1>Himmelihimmeli</h1>
+    <p>Every glowing piece is an archival finding with a himmeli in it, found in Finnish collections using our Archival AI tech.</p>
+  </div>
+
+<style>
+.tl{position:absolute;left:max(5vw,16px);right:max(5vw,16px);bottom:clamp(18px,3vw,34px);z-index:2;display:flex;gap:18px;align-items:flex-end}
+.tl-main{flex:1;position:relative;height:46px}
+.tl-line{position:absolute;left:0;right:0;top:22px;height:2px;background:linear-gradient(90deg,#b44a92,#ff7be0)}
+.dot{position:absolute;top:22px;width:28px;height:28px;margin:-13px 0 0 -14px;border:0;padding:0;background:none;cursor:pointer;display:grid;place-items:center}
+.dot::after{content:"";width:10px;height:10px;border-radius:50%;background:#ff7be0;box-shadow:0 0 6px #ff7be0;transition:transform .2s}
+.dot:hover::after,.dot.on::after{transform:scale(1.5)}
+.tl-y{position:absolute;top:0;font-size:13px;color:#cfc7b3}.tl-y.e{right:0}
+.und{display:flex;gap:6px;align-items:center;font-size:13px;color:#a9b9cf;padding-bottom:3px}
+.und .dot{position:static;margin:0}.und .dot::after{background:#d6e6ff;box-shadow:0 0 6px #9cc4ff}
+@media(max-width:600px){.tl{flex-direction:column;align-items:stretch;gap:2px}.tl-main{flex:none}.und{justify-content:flex-end}}
+</style>
+  <div class="tl" aria-label="Timeline of findings">
+    <div class="tl-main"><span class="tl-y">1913</span><span class="tl-y e">2006</span><div class="tl-line"></div><div id="dots"></div></div>
+  </div>
+</section>
+
+<style>
+.modal{position:fixed;inset:0;z-index:30;display:grid;place-items:center;padding:24px;visibility:hidden;opacity:0;transition:opacity .25s,visibility 0s .25s}
+.modal.open{visibility:visible;opacity:1;transition:opacity .25s}
+.scrim{position:absolute;inset:0;background:#050c0acc;backdrop-filter:blur(3px)}
+.dlg{position:relative;width:min(1020px,100%);height:min(660px,calc(100svh - 48px));display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);background:var(--card);color:var(--ink);border-radius:12px;overflow:hidden;box-shadow:0 30px 80px #0009;transform:translateY(12px);transition:transform .3s}
+.modal.open .dlg{transform:none}.dlg:focus{outline:none}
+.px{position:absolute;top:12px;right:12px;width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:var(--card);cursor:pointer;font-size:22px;line-height:1;z-index:3}
+.media{position:relative;background:#0b1714;color:#e9e1cf;display:flex;flex-direction:column;min-height:0}
+.seg{display:flex;gap:4px;padding:12px;z-index:2}
+.seg button{border:1px solid #ffffff2a;background:none;border-radius:20px;padding:0 14px;min-height:36px;font-size:14px;cursor:pointer;color:#cfc7b3}
+.seg button[aria-pressed=true]{background:#ff7be0;color:#1b140a;border-color:#ff7be0}
+.frame{flex:1;min-height:0;container-type:size;display:grid;place-items:center;padding:56px 16px 34px}
+.pw{position:relative;aspect-ratio:var(--r);width:min(100cqw,calc(100cqh * var(--r)));background:#1c2a26}
+.pw img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pw svg{position:absolute;inset:0;width:100%;height:100%}
+.pw .ol{fill:#ff7be033;stroke:#ff7be0;stroke-width:2;vector-effect:non-scaling-stroke;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.4s .2s ease forwards}
+.pw .bx{fill:none;stroke:#a9fcb7;stroke-width:1.5;vector-effect:non-scaling-stroke;stroke-dasharray:6 4}
+@keyframes draw{to{stroke-dashoffset:0}}
+.msg{position:absolute;left:0;right:0;bottom:10px;text-align:center;font-size:13px;color:#cfc7b3}
+.cut{max-width:100%;max-height:100%;object-fit:contain;filter:drop-shadow(0 6px 18px #000a)}
+.nav{position:absolute;top:50%;width:44px;height:44px;margin-top:-22px;border-radius:50%;border:0;background:#0b1714cc;color:#f3e9d3;font-size:22px;cursor:pointer;z-index:2}
+.nav.p{left:10px}.nav.n{right:10px}
+.pcount{position:absolute;top:18px;right:16px;font-size:13px;color:#cfc7b3}
+.info{overflow-y:auto;padding:28px 28px 30px;overscroll-behavior:contain}
+.pwhen{font-size:14px;color:var(--red);margin:4px 0 6px}
+.info h2{font-size:clamp(24px,2.6vw,30px);padding-right:44px}
+.pplace{color:var(--mute);margin:6px 0 14px}.inote{border-left:2px solid var(--red);padding-left:12px;font-size:15px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:16px 0;font-size:15px}
+dt{color:var(--mute)}dd{margin:0}
+.credit{font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:12px;overflow-wrap:anywhere}
+.rec{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:22px;background:var(--ink);color:var(--bg);text-decoration:none;margin-top:4px}
+@media(max-width:760px){.modal{padding:12px}.dlg{display:block;height:auto;max-height:calc(100svh - 24px);overflow-y:auto}.media{height:min(46svh,380px)}.info{overflow:visible;padding:22px 20px 26px}.info h2{padding-right:0}}
+</style>
+<div class="modal" id="modal" aria-hidden="true"><div class="scrim" data-close></div><div class="dlg" role="dialog" aria-modal="true" aria-labelledby="ptitle" tabindex="-1" id="dlg"></div></div>
+
+<style>
+.find h2,.how h2{font-size:clamp(28px,3.4vw,40px)}
+.find .lead{color:var(--mute);max-width:62ch;margin:10px 0 26px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(250px,100%),1fr));gap:12px}
+.card{text-align:left;border:1px solid var(--line);background:var(--card);border-radius:8px;padding:16px 18px;cursor:pointer;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--red);transform:translateY(-2px)}
+.card b{display:block;font-weight:400;font-size:24px;line-height:1;color:var(--red)}
+.card span{display:block;margin-top:8px;line-height:1.3}
+.card small{display:block;margin-top:6px;color:var(--mute);font-size:13px}
+</style>
+<section class="band find" id="findings">
+  <div class="wrap">
+    <h2>Ten moments with himmelis, 1913 to 2006</h2>
+    <p class="lead">Photographs from six Finnish collections. Photographs from the same day share one piece of the himmeli. The higher a piece hangs, the older the photograph. Finds without a date in their archive record are left out.</p>
+    <div class="cards" id="cards"></div>
+  </div>
+</section>
+
+<style>
+.how{border-top:1px solid var(--line)}
+.how .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:28px 48px;margin-top:22px}
+.how h3{font-size:22px;margin-bottom:6px}
+.how p{margin:0;color:var(--mute);max-width:60ch}
+details{margin-top:34px;border-top:1px solid var(--line);padding-top:14px}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center}
+details ol{font-size:13px;color:var(--mute);padding-left:22px;overflow-wrap:anywhere}
+details li{margin:6px 0}
+footer{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+</style>
+<section class="band how">
+  <div class="wrap">
+    <h2>How Onto found them</h2>
+    <div class="cols">
+      <div><h3>Searched</h3><p>Onto searched Finna, the shared catalogue of Finnish museums, archives and libraries, for himmeli, jouluhimmeli, olkihimmeli and himmelit. It kept openly licensed (CC BY 4.0) photographs where a himmeli is clearly visible.</p></div>
+      <div><h3>Found and cut out</h3><p>In each photograph the himmeli was located and traced, often a small detail in a busy room. The popup draws that outline over the archive photograph.</p></div>
+      <div><h3>Placed in time</h3><p>Each finding hangs at a height set by its date: the earliest near the top, the latest near the bottom, with the gaps between pieces following the years between photographs. One museum object is dated by when it was made.</p></div>
+    </div>
+    <details><summary>Image credits (CC BY 4.0)</summary><ol id="credits"></ol></details>
+  </div>
+</section>
+<footer class="band"><span class="logo" role="img" aria-label="Onto" style="--lw:120px;color:var(--red)"></span><span>Archival AI · Dasein AI Oy</span></footer>
+
+<script>
+window.HIM = { F: [{"id":"1913","year":1913,"when":"Christmas 1913","place":"Porvoo (Borgå), Teissala","en":"Christmas crowns from the Anttila farm","note":"Gabriel Nikander photographed these Christmas crowns (julkronor, the Finland-Swedish name for himmelis) from the Anttila farm in Porvoo at Christmas 1913, together with a carved roof bird. The objects are now in the Porvoo museum.","items":[{"f":"himmeli_299_left.png","k":"fb6e8397332f8afc","t":"SLS 240_8 Julkronor från gården Anttila i Borgå, ... (1913)","by":"Gabriel Nikander","inst":"Svenska litteratursällskapet i Finland","rec":"https://finna.fi/Record/sls.SLS%2B240_SLS%2B240_8","d":"Christmas 1913","o":[4000,2916],"box":[0.24,0.255,0.55,0.84],"poly":[[0.45,0],[0.62,0],[0.98,0.43],[0.69,0.67],[0.7,0.89],[0.54,1],[0.33,0.9],[0.32,0.68],[0,0.47],[0,0.3]],"q":["himmeli","jouluhimmeli","himmelit"],"attr":"Kuva: Gabriel Nikander / Svenska litteratursällskapet i Finland. Finna: https://finna.fi/Record/sls.SLS%2B240_SLS%2B240_8. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi.","note":"Christmas crowns from the Anttila farm in Porvoo, photographed in Teissala at Christmas 1913, with a roof bird from Strömsberg and a board with a cross ornament from a door in Liljendal, Eskilom. The objects are now in the Porvoo museum."}]},{"id":"1914","year":1914,"when":"1914","place":"Porvoo (Borgå), Sondby","en":"A Christmas table in Ed. Karlsson's Christmas room","note":"Buns laid out in the newer style, a leg of mutton with a knife, and a wooden 'julbisin' figure on the master's bench, sprinkled with beer now and then over the holiday. The himmeli above is wired in place so it cannot turn.","items":[{"f":"himmeli_307.png","k":"22d8c68c2295474a","t":"SLS 240_57 Julbord i Ed. Karlssons julstuga (1914)","by":"Gabriel Nikander","inst":"Svenska litteratursällskapet i Finland","rec":"https://finna.fi/Record/sls.SLS%2B240_SLS%2B240_57","d":"1914","o":[4000,2805],"box":[0.355,0.035,0.575,0.34],"poly":[[0.35,0],[0.53,0],[1,0.28],[0.96,0.5],[0.75,0.74],[0.7,0.96],[0.5,1],[0.3,0.82],[0,0.72],[0,0.43],[0.18,0.2]],"q":["himmeli","jouluhimmeli","olkihimmeli","himmelit"],"attr":"Kuva: Gabriel Nikander / Svenska litteratursällskapet i Finland. Finna: https://finna.fi/Record/sls.SLS%2B240_SLS%2B240_57. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi.","note":"A Christmas table in Ed. Karlsson's Christmas room. The buns are laid out in the newer style; on the left is a leg of mutton with a knife. Behind the table, on the master's bench, stands a wooden 'julbisin' figure, used in Pellinge and sprinkled with beer now and then over the holiday. The crown (himmeli) is wired in place so it cannot turn."}]},{"id":"1936","year":1936,"when":"1936","place":"Kauhajoki","en":"Helka Mäkelä looks at a himmeli her sister made","note":"Taken by Yrjö Yli-Vakkuri on a glass-plate negative in Kauhajoki, South Ostrobothnia.","items":[{"f":"himmeli_184.png","k":"b88fd2eec87ac5b1","t":"Helka Mäkelä tarkastelee sisarensa tekemää himmeliä","by":"Yli-Vakkuri, Yrjö, kuvaaja","inst":"Museovirasto · Kansatieteen kuvakokoelma (Yrjö Yli-Vakkurin kokoelma)","rec":"https://finna.fi/Record/museovirasto.ce76f35a-fd1a-4045-b2fb-c04b9e164155","d":"1936","o":[2183,3000],"box":[0.1,0,0.84,0.54],"poly":[[0.48,0],[0.98,0.49],[0.68,0.78],[0.55,1],[0.43,0.95],[0.42,0.77],[0.29,0.73],[0.01,0.54]],"q":["himmeli","himmelit"],"attr":"Kuva: Yli-Vakkuri, Yrjö, kuvaaja / Kansatieteen kuvakokoelma (Yrjö Yli-Vakkurin kokoelma) / Museovirasto. Finna: https://finna.fi/Record/museovirasto.ce76f35a-fd1a-4045-b2fb-c04b9e164155. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi.","note":"Glass-plate negative, 12 × 9 cm."}]},{"id":"1960","year":1960,"when":"1960s","place":"Helsinki","en":"Ritva Kyytinen admiring a himmeli","note":"The record dates this photograph only to the 1960s, so it hangs at 1960.","items":[{"f":"himmeli_174.png","k":"579eee526e951540","t":"Ritva Kyytinen ihailemassa himmeliä","by":"Kyytinen, Pekka, kuvaaja","inst":"Museovirasto · Kansatieteen kuvakokoelma (Pekka Kyytisen kokoelma)","rec":"https://finna.fi/Record/museovirasto.0A82A723594212E35CC28664531C268B","d":"1960–1969","o":[1200,1196],"box":[0.35,0.105,0.89,0.73],"poly":[[0.463,0.0],[0.519,0.0],[0.685,0.12],[0.833,0.232],[0.852,0.296],[0.981,0.328],[0.981,0.44],[0.87,0.52],[0.87,0.664],[0.778,0.68],[0.759,0.536],[0.556,0.744],[0.685,0.808],[0.685,0.92],[0.611,1.0],[0.463,1.0],[0.37,0.936],[0.352,0.824],[0.426,0.76],[0.352,0.68],[0.278,0.696],[0.222,0.696],[0.222,0.616],[0.185,0.568],[0.167,0.504],[0.019,0.52],[0.0,0.344],[0.148,0.296],[0.148,0.248],[0.333,0.152]],"q":["himmeli","jouluhimmeli","himmelit"],"attr":"Kuva: Kyytinen, Pekka, kuvaaja / Kansatieteen kuvakokoelma (Pekka Kyytisen kokoelma) / Museovirasto. Finna: https://finna.fi/Record/museovirasto.0A82A723594212E35CC28664531C268B. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi.","note":""}]},{"id":"1965","year":1965,"when":"6 August 1965","place":"Imatra, Varpasaari","en":"Topping-out party for the farm's new cowshed","note":"A summer party, not Christmas: guests gathered in a Karelian farmhouse to celebrate the new cowshed, under a himmeli left hanging from the ceiling.","items":[{"f":"himmeli_257.png","k":"845a16d4f5257a9b","t":"Kotitalon navetan harjakaiset","by":"Kosken Kuvaamo, valokuvaaja","inst":"Etelä-Karjalan museo","rec":"https://finna.fi/Record/lappeenrannanmuseot.bd7102d6-f53e-46f7-898f-4ebf400773e4","d":"6 August 1965","o":[1200,1190],"box":[0.347,0.029,0.505,0.28],"poly":[[0.49,0],[0.71,0.12],[1,0.65],[0.95,0.94],[0.3,1],[0.07,0.75],[0,0.47]],"q":["himmeli","himmelit"],"attr":"Kuva: Kosken Kuvaamo, valokuvaaja / Etelä-Karjalan museo. Finna: https://finna.fi/Record/lappeenrannanmuseot.bd7102d6-f53e-46f7-898f-4ebf400773e4. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi.","note":""},{"f":"himmeli_258.png","k":"1a63985d5e768e10","t":"Kotitalon navetan harjakaiset","by":"Kosken Kuvaamo, valokuvaaja","inst":"Etelä-Karjalan museo","rec":"https://finna.fi/Record/lappeenrannanmuseot.7a6a02e4-4e66-4265-95d6-408fe0fee277","d":"6 August 1965","o":[1200,1185],"box":[0.18,0.012,0.39,0.3],"poly":[[0.48,0],[0.85,0.32],[1,0.59],[0.86,0.89],[0.59,1],[0.05,0.89],[0,0.49]],"q":["himmeli","himmelit"],"attr":"Kuva: Kosken Kuvaamo, valokuvaaja / Etelä-Karjalan museo. Finna: https://finna.fi/Record/lappeenrannanmuseot.7a6a02e4-4e66-4265-95d6-408fe0fee277. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi.","note":"Second from the left is the writer Hilja Valtonen; a stuffed pike sits in a display case."}]},{"id":"1969","year":1969,"when":"1969","place":"Tampere","en":"Himmeli, an advertising photograph","note":"Ensio Kauppila's advertising photograph survives both as a print and as a negative image.","items":[{"f":"himmeli_018.png","k":"5abfb211aa436e3d","t":"Himmeli","by":"Ensio Kauppila, valokuvaaja","inst":"Vapriikin kuva-arkisto","rec":"https://finna.fi/Record/siiri.urn%3Anbn%3Afi-vapriikkihttp%253A%252F%252Fmuseosiiri.tampere.fi%253A8080%252FVALOKUVA%252Fcontent%252FSIR_EXEC%252Fimages%252Fprimary%252F20070509%252F11787137000660.jpg","d":"1969","o":[3152,2904],"box":null,"poly":[[0.5,0],[0.53,0],[0.89,0.55],[0.84,0.99],[0.69,0.99],[0.68,0.77],[0.47,0.87],[0.25,0.98],[0.14,0.95],[0.1,0.55]],"q":["himmeli","himmelit"],"attr":"Kuva: Ensio Kauppila, valokuvaaja / Vapriikin kuva-arkisto. Finna: https://finna.fi/Record/siiri.urn%3Anbn%3Afi-vapriikkihttp%253A%252F%252Fmuseosiiri.tampere.fi%253A8080%252FVALOKUVA%252Fcontent%252FSIR_EXEC%252Fimages%252Fprimary%252F20070509%252F11787137000660.jpg. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi.","note":""},{"f":"himmeli_038.png","k":"b152da2649903436","t":"Himmeli negatiivikuvana","by":"Ensio Kauppila, valokuvaaja","inst":"Vapriikin kuva-arkisto","rec":"https://finna.fi/Record/siiri.urn%3Anbn%3Afi-vapriikkihttp%253A%252F%252Fmuseosiiri.tampere.fi%253A8080%252FVALOKUVA%252Fcontent%252FSIR_EXEC%252Fimages%252Fprimary%252F20070509%252F11787137288430.jpg","d":"1969","o":[2958,2860],"box":null,"poly":[[0.49,0],[0.51,0],[0.92,0.57],[0.85,0.98],[0.63,0.96],[0.5,0.88],[0.24,0.97],[0.1,0.98],[0.08,0.55]],"q":["himmeli","himmelit"],"attr":"Kuva: Ensio Kauppila, valokuvaaja / Vapriikin kuva-arkisto. Finna: https://finna.fi/Record/siiri.urn%3Anbn%3Afi-vapriikkihttp%253A%252F%252Fmuseosiiri.tampere.fi%253A8080%252FVALOKUVA%252Fcontent%252FSIR_EXEC%252Fimages%252Fprimary%252F20070509%252F11787137288430.jpg. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi.","note":""}]},{"id":"1976","year":1976,"when":"December 1976","place":"Helsinki","en":"A craft shop at Christmas","note":"Eeva Rista photographed a craft shop's Christmas display: a table set with straw himmelis and wooden bowls.","items":[{"f":"himmeli_206.png","k":"bf73832543304f96","t":"Taidekäsityömyymälä","by":"Rista, Eeva, valokuvaaja","inst":"Helsingin kaupunginmuseo","rec":"https://finna.fi/Record/hkm.6124FDCC-11D8-4A6B-A298-59751E156284","d":"December 1976","o":[1280,1920],"box":[0.28,0.04,0.75,0.34],"poly":[[0.5,0],[1,0.64],[0.9,1],[0.12,1],[0,0.64]],"q":["himmeli","jouluhimmeli","olkihimmeli","himmelit"],"attr":"Kuva: Rista, Eeva, valokuvaaja / Helsingin kaupunginmuseo. Finna: https://finna.fi/Record/hkm.6124FDCC-11D8-4A6B-A298-59751E156284. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi.","note":""},{"f":"himmeli_211.png","k":"f589751b950721d5","t":"Taidekäsityömyymälä","by":"Rista, Eeva, valokuvaaja","inst":"Helsingin kaupunginmuseo","rec":"https://finna.fi/Record/hkm.CDE4655B-054F-455F-835D-FB8F028E3F06","d":"December 1976","o":[1920,1257],"box":[0.68,0.005,0.96,0.365],"poly":[[0.5,0],[1,0.64],[0.9,1],[0.12,1],[0,0.64]],"q":["himmeli","jouluhimmeli","olkihimmeli","himmelit"],"attr":"Kuva: Rista, Eeva, valokuvaaja / Helsingin kaupunginmuseo. Finna: https://finna.fi/Record/hkm.CDE4655B-054F-455F-835D-FB8F028E3F06. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi.","note":""}]},{"id":"1987","year":1987,"when":"Made 1987–88","place":"Jyväskylä","en":"A straw himmeli, five pieces to a side","note":"This is a museum object, so its date is when it was made rather than when it was photographed. Built from 7 cm straws, from one piece at the top until each side has five, it hung as a Christmas decoration from 1988 to 2022.","items":[{"f":"himmeli_139.png","k":"13b893861f9ebabc","t":"jouluinen olkihimmeli; himmeli; olkihimmeli","by":"Suhonen, Sirpa, kuvaaja","inst":"Keski-Suomen museo","rec":"https://finna.fi/Record/ksm.169512498060200","d":"Made 1987–1988 (estimate)","o":[1500,1381],"box":null,"poly":[[0.46,0],[0.49,0],[0.96,0.55],[0.91,0.87],[0.47,0.98],[0.03,0.85],[0.03,0.53]],"q":["himmeli","jouluhimmeli","olkihimmeli","himmelit"],"attr":"Kuva: Suhonen, Sirpa, kuvaaja / Keski-Suomen museo. Finna: https://finna.fi/Record/ksm.169512498060200. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi.","note":"Object record, not a dated photograph. Straw himmeli made in Jyväskylä around 1987–88 and used as a Christmas decoration from 1988 to 2022. Built from 7 cm straws, starting from one piece and growing until each side has five; 47 cm high."}]},{"id":"1990","year":1990,"when":"15 February 1990","place":"Kauniainen, Suomen Raamattuopisto","en":"Four himmelis at the Finnish Bible Institute","note":"Markku Hyvönen photographed four different himmelis at Suomen Raamattuopisto on one day: three by Aune Iitiä of Lappeenranta and a round one by a student named Kuisma.","items":[{"f":"himmeli_000.png","k":"e122943a742266e4","t":"himmeli","by":"Hyvönen, Markku, kuvaaja","inst":"Museovirasto · Kansatieteen kuvakokoelma","rec":"https://finna.fi/Record/museovirasto.017F1A5E74DD21EDAA1E3C2CCE997B06","d":"15 February 1990","o":[861,1200],"box":null,"poly":[[0.47,0],[0.51,0],[0.51,0.07],[1,0.43],[0.86,0.66],[0.15,0.67],[0,0.48],[0.45,0.08]],"q":["himmeli","jouluhimmeli","olkihimmeli","himmelit"],"attr":"Kuva: Hyvönen, Markku, kuvaaja / Kansatieteen kuvakokoelma / Museovirasto. Finna: https://finna.fi/Record/museovirasto.017F1A5E74DD21EDAA1E3C2CCE997B06. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi.","note":"Straw himmeli made by Aune Iitiä of Lappeenranta, 63 × 63 cm at its widest, with 7 cm cube edges. Photographed in a corridor of Suomen Raamattuopisto (the Finnish Bible Institute) before it was moved to attic storage for the summer."},{"f":"himmeli_001.png","k":"012831a3042e9bf0","t":"himmeli","by":"Hyvönen, Markku, kuvaaja","inst":"Museovirasto · Kansatieteen kuvakokoelma","rec":"https://finna.fi/Record/museovirasto.631C063C15201AA81B3E68C5839FFE79","d":"15 February 1990","o":[845,1200],"box":null,"poly":[[0.49,0],[0.52,0],[0.52,0.19],[0.89,0.49],[0.91,0.73],[0.51,0.85],[0.1,0.71],[0.08,0.49],[0.49,0.19]],"q":["himmeli","jouluhimmeli","olkihimmeli","himmelit"],"attr":"Kuva: Hyvönen, Markku, kuvaaja / Kansatieteen kuvakokoelma / Museovirasto. Finna: https://finna.fi/Record/museovirasto.631C063C15201AA81B3E68C5839FFE79. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi.","note":"Straw himmeli made by Aune Iitiä of Lappeenranta; its largest cube has 20 cm sides. It hung in the entrance hall of Suomen Raamattuopisto and was to be moved to attic storage for the summer."},{"f":"himmeli_012.png","k":"dd0cf3fb72a19f46","t":"himmeli","by":"Hyvönen, Markku, kuvaaja","inst":"Museovirasto · Kansatieteen kuvakokoelma","rec":"https://finna.fi/Record/museovirasto.27ABD5D74747DCA7430EDFA3DE16EF69","d":"15 February 1990","o":[856,1200],"box":null,"poly":[[0.47,0],[0.51,0],[0.53,0.05],[0.86,0.27],[0.99,0.44],[0.99,0.62],[0.66,0.91],[0.4,0.91],[0.06,0.64],[0.06,0.4],[0.45,0.05]],"q":["himmeli","jouluhimmeli","olkihimmeli","himmelit"],"attr":"Kuva: Hyvönen, Markku, kuvaaja / Kansatieteen kuvakokoelma / Museovirasto. Finna: https://finna.fi/Record/museovirasto.27ABD5D74747DCA7430EDFA3DE16EF69. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi.","note":"Straw himmeli made by Aune Iitiä of Lappeenranta; its large central cube has 43 cm sides. Photographed in the dining hall of Suomen Raamattuopisto."},{"f":"himmeli_013.png","k":"4d3754aeaf66cc27","t":"himmeli","by":"Hyvönen, Markku, kuvaaja","inst":"Museovirasto · Kansatieteen kuvakokoelma","rec":"https://finna.fi/Record/museovirasto.EAD3349BDFB205A944697B8ADEBA953D","d":"15 February 1990","o":[846,1200],"box":null,"poly":[[0.52,0],[0.55,0],[0.55,0.12],[0.93,0.48],[0.92,0.54],[0.7,0.57],[0.74,0.84],[0.25,0.84],[0.26,0.57],[0.12,0.5],[0.16,0.42],[0.52,0.12]],"q":["himmeli","jouluhimmeli","olkihimmeli","himmelit"],"attr":"Kuva: Hyvönen, Markku, kuvaaja / Kansatieteen kuvakokoelma / Museovirasto. Finna: https://finna.fi/Record/museovirasto.EAD3349BDFB205A944697B8ADEBA953D. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi.","note":"Round straw himmeli, 27 cm across and 50 cm tall, with ears of grain on the top and bottom rings. Made by a student named Kuisma and still hanging in the maker's room at Suomen Raamattuopisto."}]},{"id":"2006","year":2006,"when":"December 2006","place":"Tampere, Amuri","en":"Himmeli exhibition at Amurin Helmi","note":"Reetta Tervakangas photographed a himmeli exhibition at Amurin Helmi in Tampere's Amuri district, on 5 and 29 December 2006.","items":[{"f":"himmeli_168.png","k":"f5b6478f965d918a","t":"Himmelinäyttely Amurin Helmessä","by":"Reetta Tervakangas, valokuvaaja","inst":"Vapriikin kuva-arkisto","rec":"https://finna.fi/Record/siiri.urn%3Anbn%3Afi-vapriikkihttp%253A%252F%252Fmuseosiiri.tampere.fi%253A8080%252FVALOKUVA%252Fcontent%252FSIR_EXEC%252Fimages%252Fprimary%252F20090907%252F12523071955890.jpg","d":"5 December 2006","o":[2912,4368],"box":[0.5,0.128,0.825,0.472],"poly":[[0.43,0],[0.53,0],[0.56,0.09],[0.89,0.42],[0.89,0.63],[1,0.81],[0.96,1],[0,1],[0,0.8],[0.13,0.61],[0.13,0.42]],"q":["himmeli","himmelit"],"attr":"Kuva: Reetta Tervakangas, valokuvaaja / Vapriikin kuva-arkisto. Finna: https://finna.fi/Record/siiri.urn%3Anbn%3Afi-vapriikkihttp%253A%252F%252Fmuseosiiri.tampere.fi%253A8080%252FVALOKUVA%252Fcontent%252FSIR_EXEC%252Fimages%252Fprimary%252F20090907%252F12523071955890.jpg. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi.","note":""},{"f":"himmeli_175.png","k":"43a4c5b2a2d9c227","t":"Himmelinäyttely Amurin Helmessä","by":"Reetta Tervakangas, valokuvaaja","inst":"Vapriikin kuva-arkisto","rec":"https://finna.fi/Record/siiri.urn%3Anbn%3Afi-vapriikkihttp%253A%252F%252Fmuseosiiri.tampere.fi%253A8080%252FVALOKUVA%252Fcontent%252FSIR_EXEC%252Fimages%252Fprimary%252F20090907%252F12523066437790.jpg","d":"29 December 2006","o":[2912,4368],"box":[0.55,0.058,0.82,0.752],"poly":null,"q":["himmeli","himmelit"],"attr":"Kuva: Reetta Tervakangas, valokuvaaja / Vapriikin kuva-arkisto. Finna: https://finna.fi/Record/siiri.urn%3Anbn%3Afi-vapriikkihttp%253A%252F%252Fmuseosiiri.tampere.fi%253A8080%252FVALOKUVA%252Fcontent%252FSIR_EXEC%252Fimages%252Fprimary%252F20090907%252F12523066437790.jpg. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi.","note":""}]}] };
+{
+const H = window.HIM, F = H.F;
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const byId = Object.fromEntries(F.map(g => [g.id, g]));
+const dated = F.filter(g => g.year), und = F.filter(g => !g.year);
+const y0 = 1913, y1 = 2006;
+const label = g => g.year ? g.when : 'Undated';
+H.label = g => g.year ? g.when : 'Undated';
+
+document.getElementById('dots').innerHTML = dated.map(g => `<button class="dot" data-id="${esc(g.id)}" style="left:${((g.year - y0) / (y1 - y0) * 100).toFixed(2)}%" aria-label="${esc(g.when + ': ' + g.en)}" title="${esc(g.when + ' · ' + g.en)}"></button>`).join('');
+document.getElementById('cards').innerHTML = F.map(g => {
+  const n = g.items.length, inst = [...new Set(g.items.map(i => i.inst))].join(', ');
+  return `<button class="card" data-id="${esc(g.id)}"><b>${esc(label(g))}</b><span>${esc(g.en)}</span><small>${esc([g.place, inst].filter(Boolean).join(' · '))}${n > 1 ? ' · ' + n + ' photographs' : ''}</small></button>`;
+}).join('');
+document.getElementById('credits').innerHTML = F.flatMap(g => g.items).map(i => `<li>${esc(i.attr)}</li>`).join('');
+
+const modal = document.getElementById('modal'), dlg = document.getElementById('dlg');
+let cur = null, idx = 0, mode = 'photo', lastFocus = null;
+
+function overlay(i) {
+  const W = i.o[0], Hh = i.o[1], b = i.box || [0, 0, 1, 1];
+  const bx = b[0] * W, by = b[1] * Hh, bw = (b[2] - b[0]) * W, bh = (b[3] - b[1]) * Hh;
+  const poly = i.poly ? i.poly.map(p => (bx + p[0] * bw).toFixed(1) + ',' + (by + p[1] * bh).toFixed(1)).join(' ') : '';
+  return `<svg viewBox="0 0 ${W} ${Hh}" preserveAspectRatio="none" aria-hidden="true">${i.box ? `<rect class="bx" x="${bx}" y="${by}" width="${bw}" height="${bh}"/>` : ''}${poly ? `<polygon class="ol" pathLength="1" points="${poly}"/>` : ''}</svg>`;
+}
+
+function render() {
+  const g = cur, i = g.items[idx], n = g.items.length;
+  const area = i.box ? Math.max(1, Math.round((i.box[2] - i.box[0]) * (i.box[3] - i.box[1]) * 100)) : null;
+  const media = mode === 'photo'
+    ? `<div class="pw" style="--r:${i.o[0] / i.o[1]}"><img src="photos/${esc(i.k)}.jpg" alt="${esc('Archive photograph: ' + i.t)}">${overlay(i)}</div>`
+    : `<img class="cut" src="cutouts/${esc(i.f)}" alt="${esc('Himmeli cut out from the photograph “' + i.t + '”')}">`;
+  dlg.innerHTML = `
+    <button class="px" data-close aria-label="Close">×</button>
+    <div class="media">
+      <div class="frame">${media}</div>
+      <p class="msg" hidden></p>
+      ${n > 1 ? `<button class="nav p" aria-label="Previous photograph">‹</button><button class="nav n" aria-label="Next photograph">›</button>` : ''}
+    </div>
+    <div class="info">
+      <p class="pwhen">${esc(label(g))}${n > 1 ? ` · photograph ${idx + 1} of ${n}` : ''}</p>
+      <h2 id="ptitle">${esc(g.en)}</h2>
+      <p class="pplace">${esc([g.place, i.inst].filter(Boolean).join(' · '))}</p>
+      <p>${esc(g.note)}</p>${i.note ? `<p class="inote">${esc(i.note)}</p>` : ''}
+      <p style="color:var(--mute);font-size:14px">${area ? `The himmeli takes up about ${area}% of the original photograph (outlined).` : 'The himmeli is the subject of the photograph.'}</p>
+      <dl>
+        <dt>Original title</dt><dd>${esc(i.t)}</dd>
+        <dt>Photographer</dt><dd>${esc(i.by || 'Not recorded')}</dd>
+        <dt>Institution</dt><dd>${esc(i.inst)}</dd>
+        <dt>Date</dt><dd>${esc(i.d)}</dd>
+        <dt>Found with</dt><dd>${esc(i.q.join(', '))}</dd>
+      </dl>
+      <a class="rec" href="${esc(i.rec)}" target="_blank" rel="noopener">Open the record on Finna</a>
+      <p class="credit">${esc(i.attr)}</p>
+    </div>`;
+  const img = dlg.querySelector('.frame img'), msg = dlg.querySelector('.msg');
+  img.addEventListener('error', () => { img.style.visibility = 'hidden'; msg.hidden = false; msg.textContent = mode === 'photo' ? `Archive photograph not attached yet (${i.k}.jpg)` : `Cutout not attached yet (${i.f})`; });
+  dlg.querySelector('.nav.p')?.addEventListener('click', () => { idx = (idx - 1 + n) % n; render(); });
+  dlg.querySelector('.nav.n')?.addEventListener('click', () => { idx = (idx + 1) % n; render(); });
+}
+
+function open(id) {
+  const g = byId[id]; if (!g) return;
+  if (!cur) lastFocus = document.activeElement;
+  cur = g; idx = 0; render();
+  modal.classList.add('open'); modal.setAttribute('aria-hidden', 'false');
+  document.querySelectorAll('.dot').forEach(d => d.classList.toggle('on', d.dataset.id === id));
+  if (location.hash !== '#find-' + id) history.replaceState(null, '', '#find-' + id);
+  dlg.focus({ preventScroll: true });
+  H.onOpen && H.onOpen(id);
+}
+function close() {
+  if (!cur) return;
+  modal.classList.remove('open'); modal.setAttribute('aria-hidden', 'true'); cur = null;
+  document.querySelectorAll('.dot.on').forEach(d => d.classList.remove('on'));
+  history.replaceState(null, '', location.pathname + location.search);
+  H.onClose && H.onClose();
+  lastFocus && lastFocus.focus && lastFocus.focus({ preventScroll: true });
+}
+H.open = open; H.close = close;
+
+document.addEventListener('click', e => {
+  if (e.target.closest('[data-close]')) return close();
+  const b = e.target.closest('[data-id]'); if (b) open(b.dataset.id);
+});
+document.addEventListener('keydown', e => {
+  if (!cur) return;
+  if (e.key === 'Escape') close();
+  if (cur.items.length > 1 && (e.key === 'ArrowRight' || e.key === 'ArrowLeft')) { const n = cur.items.length; idx = (idx + (e.key === 'ArrowRight' ? 1 : n - 1)) % n; render(); }
+});
+const fromHash = () => { const m = location.hash.match(/^#find-(\w+)$/); if (m) open(m[1]); };
+window.addEventListener('hashchange', fromHash);
+fromHash();
+}
+</script>
+
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+{
+const H = window.HIM, F = H.F;
+const stage = document.getElementById('stage'), host = document.getElementById('scene'), tagsEl = document.getElementById('tags');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); }
+catch (e) { document.getElementById('load').textContent = 'The 3D view could not start in this browser. All findings are listed below.'; throw e; }
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+host.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+{ const bc = document.createElement('canvas'); bc.width = bc.height = 512; const x = bc.getContext('2d'), gr = x.createRadialGradient(300, 190, 10, 256, 256, 420);
+  gr.addColorStop(0, '#1a3a32'); gr.addColorStop(.55, '#0b1a16'); gr.addColorStop(1, '#050c0a'); x.fillStyle = gr; x.fillRect(0, 0, 512, 512);
+  const bt = new THREE.CanvasTexture(bc); bt.colorSpace = THREE.SRGBColorSpace; scene.background = bt; }
+const camera = new THREE.PerspectiveCamera(30, 1, 0.1, 200);
+camera.position.set(0, 1.5, 20);
+
+// ---- hand-made, uneven himmeli: one large open octahedron, chains of smaller ones hanging from its corners
+let seed = 11; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647, jr = a => (rnd() * 2 - 1) * a;
+const V = (x, y, z) => new THREE.Vector3(x, y, z);
+const pieces = [], threads = [];
+function piece(c, r, hT, hB, o = {}) {
+  const rot = o.rot ?? rnd() * Math.PI / 2;
+  const eq = [0, 1, 2, 3].map(k => { const a = rot + k * Math.PI / 2, rr = r * (1 + jr(.08)); return V(c.x + Math.sin(a) * rr, c.y + jr(r * .06), c.z + Math.cos(a) * rr); });
+  const p = { c, r, v: [...eq, V(c.x + jr(r * .07), c.y + hT, c.z + jr(r * .07)), V(c.x + jr(r * .07), c.y - hB, c.z + jr(r * .07))], cand: o.cand !== false, und: !!o.und, w: o.w || (r > 1 ? .032 : r > .45 ? .02 : .014) };
+  pieces.push(p); return p;
+}
+function hang(pt, t, r, o = {}) {
+  const hT = r * (1.3 + jr(.15)), hB = r * (1.15 + jr(.15)), top = V(pt.x + jr(.03), pt.y - t, pt.z + jr(.03));
+  threads.push([pt.clone(), top.clone()]);
+  const p = piece(V(top.x, top.y - hT, top.z), r, hT, hB, o);
+  p.v[4].copy(top);
+  if (o.inner) piece(p.c.clone(), r * .42, hT * .45, hB * .45, { cand: false, w: .011 });
+  return p;
+}
+function chain(pt, specs) {
+  let p = null;
+  for (const s of specs) {
+    p = hang(pt, s.t, s.r, s);
+    for (const [k, t, r] of s.pend || []) hang(p.v[k], t, r, { cand: true });
+    pt = p.v[5];
+  }
+  return p;
+}
+const M = piece(V(0, 0, 0), 2.05, 2.7, 2.0, { cand: false, rot: .35, w: .036 });
+piece(V(.18, -.25, .1), .5, .72, .58);
+piece(V(-.08, 1.35, .05), .3, .44, .36);
+chain(M.v[0], [{ t: .35, r: .62, inner: true }, { t: .3, r: .38, pend: [[1, .25, .22]] }, { t: .25, r: .24 }]);
+chain(M.v[1], [{ t: .55, r: .44 }, { t: .3, r: .3 }]);
+chain(M.v[2], [{ t: .25, r: .7, inner: true, pend: [[0, .3, .3], [2, .5, .27]] }, { t: .35, r: .4 }, { t: .3, r: .26 }]);
+chain(M.v[3], [{ t: .7, r: .5 }, { t: .25, r: .42, pend: [[3, .35, .25]] }, { t: .3, r: .3 }, { t: .25, r: .22 }]);
+chain(M.v[5], [{ t: .35, r: .56, inner: true }, { t: .25, r: .38 }, { t: .22, r: .26, cand: false }, { t: .2, r: .2, cand: false }]);
+
+const EDGES = [[0, 1], [1, 2], [2, 3], [3, 0], [0, 4], [1, 4], [2, 4], [3, 4], [0, 5], [1, 5], [2, 5], [3, 5]];
+const FACES = [[0, 1, 4], [1, 2, 4], [2, 3, 4], [3, 0, 4], [1, 0, 5], [2, 1, 5], [3, 2, 5], [0, 3, 5]];
+
+const box = new THREE.Box3(); pieces.forEach(p => p.v.forEach(v => box.expandByPoint(v)));
+const ctr = box.getCenter(V(0, 0, 0)), size = box.getSize(V(0, 0, 0));
+const group = new THREE.Group(); group.position.set(-ctr.x, -ctr.y, -ctr.z);
+const pivot = new THREE.Group(); pivot.add(group); scene.add(pivot);
+
+// ---- straw / wood texture
+const tc = document.createElement('canvas'); tc.width = 64; tc.height = 256;
+{ const x = tc.getContext('2d'); x.fillStyle = '#e2a8c8'; x.fillRect(0, 0, 64, 256);
+  for (let i = 0; i < 70; i++) { const u = rnd() * 64; x.strokeStyle = `rgba(${rnd() < .5 ? '120,45,95' : '255,226,245'},${.12 + rnd() * .25})`; x.lineWidth = .6 + rnd() * 2; x.beginPath(); x.moveTo(u, 0); x.bezierCurveTo(u + jr(3), 90, u + jr(3), 170, u + jr(2), 256); x.stroke(); }
+  for (const v of [18, 238]) { x.fillStyle = 'rgba(110,35,85,.35)'; x.fillRect(0, v, 64, 5); } }
+const woodTex = new THREE.CanvasTexture(tc); woodTex.colorSpace = THREE.SRGBColorSpace;
+
+const cyl = new THREE.CylinderGeometry(1, 1, 1, 8, 1, true), up = V(0, 1, 0);
+const placeEdge = (m, a, b, r) => { const d = b.clone().sub(a), len = d.length(); return m.compose(a.clone().add(b).multiplyScalar(.5), new THREE.Quaternion().setFromUnitVectors(up, d.normalize()), V(r, len, r)); };
+
+const nE = pieces.length * 12, straws = new THREE.InstancedMesh(cyl, new THREE.MeshStandardMaterial({ map: woodTex, roughness: .55, metalness: .05 }), nE);
+{ const m = new THREE.Matrix4(), col = new THREE.Color(), c1 = new THREE.Color('#7a3d62'), c2 = new THREE.Color('#c98bb2'); let n = 0;
+  for (const p of pieces) for (const [i, j] of EDGES) { straws.setMatrixAt(n, placeEdge(m, p.v[i], p.v[j], p.w)); straws.setColorAt(n++, col.copy(c1).lerp(c2, rnd())); } }
+group.add(straws);
+
+const linen = new THREE.MeshStandardMaterial({ color: 0xf0c8e2, roughness: .9 });
+for (const [a, b] of threads) group.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.LineCurve3(a, b), 1, .006, 5), linen));
+group.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.LineCurve3(M.v[4], V(M.v[4].x, M.v[4].y + 12, M.v[4].z)), 1, .008, 5), linen));
+
+// ---- place findings by height: older = higher, gaps follow the years
+const dated = F.filter(g => g.year).sort((a, b) => a.year - b.year), und = F.filter(g => !g.year);
+const cands = pieces.filter(p => p.cand && !p.und), unds = pieces.filter(p => p.und);
+const yTop = Math.max(...cands.map(p => p.c.y)), yBot = Math.min(...cands.map(p => p.c.y));
+const yA = dated[0].year, yB = dated[dated.length - 1].year, slot = {}, used = new Set();
+for (const g of dated) {
+  const target = yTop - (g.year - yA) / (yB - yA) * (yTop - yBot);
+  let best = null; for (const p of cands) if (!used.has(p) && (!best || Math.abs(p.c.y - target) < Math.abs(best.c.y - target))) best = p;
+  used.add(best); slot[g.id] = best;
+}
+und.forEach((g, i) => slot[g.id] = unds[i]);
+
+const glow = {}, hits = [];
+for (const g of F) {
+  const p = slot[g.id], warm = !!g.year;
+  const mat = new THREE.MeshStandardMaterial({ map: woodTex, color: warm ? 0xf0fff2 : 0xe6f0ff, emissive: warm ? 0xa9fcb7 : 0x9cc4ff, emissiveIntensity: 1.1, roughness: .4 });
+  const em = new THREE.InstancedMesh(cyl, mat, 12), m = new THREE.Matrix4();
+  EDGES.forEach(([i, j], n) => em.setMatrixAt(n, placeEdge(m, p.v[i], p.v[j], p.w * 1.25)));
+  const geo = new THREE.BufferGeometry(); geo.setFromPoints(FACES.flat().map(i => p.v[i]));
+  const core = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color: warm ? 0xa9fcb7 : 0xaed0ff, transparent: true, opacity: .12, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide }));
+  core.userData.id = g.id;
+  const tag = document.createElement('div'); tag.className = 'tag' + (warm ? '' : ' u'); tag.textContent = H.label(g); tagsEl.appendChild(tag);
+  group.add(em, core); hits.push(core);
+  glow[g.id] = { mat, core, tag, p, phase: rnd() * 6 };
+}
+
+// ---- light and post
+scene.add(new THREE.AmbientLight(0xfff1dc, .4));
+const key1 = new THREE.DirectionalLight(0xffe2f0, 1.8); key1.position.set(5, 7, 8); scene.add(key1);
+const rim = new THREE.DirectionalLight(0x9fc0ff, 1.0); rim.position.set(-6, 2, -7); scene.add(rim);
+const composer = new EffectComposer(renderer);
+composer.addPass(new RenderPass(scene, camera));
+const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), .55, .3, .78);
+composer.addPass(bloom); composer.addPass(new OutputPass());
+
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enablePan = false; controls.enableDamping = true; controls.minDistance = 8; controls.maxDistance = 45;
+controls.minPolarAngle = .85; controls.maxPolarAngle = 2.1;
+let busy = false, idleT = 0;
+controls.addEventListener('start', () => { busy = true; clearTimeout(idleT); });
+controls.addEventListener('end', () => { idleT = setTimeout(() => busy = false, 2500); });
+
+const TALL = size.y + .8, WIDE = Math.max(size.x, size.z) * 1.1;
+function resize() { const w = host.clientWidth, h = host.clientHeight; renderer.setSize(w, h, false); composer.setSize(w, h); camera.aspect = w / h;
+  const tv = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)), narrow = w < 700;
+  let dist = Math.max((TALL / 2) / tv, (WIDE / 2) / (tv * camera.aspect) * (narrow ? 1 : 1.7)) * 1.05;
+  if (w >= 1000) camera.setViewOffset(w, h, -w * .14, 0, w, h);
+  else if (narrow) { dist *= 1.42; camera.setViewOffset(w, h, 0, -h * .08, w, h); }
+  else camera.clearViewOffset();
+  camera.position.setLength(dist); camera.updateProjectionMatrix(); }
+const ro = new ResizeObserver(resize); ro.observe(host); resize();
+
+// ---- picking
+const ray = new THREE.Raycaster(), ptr = new THREE.Vector2();
+let hover = null, selected = null, targetRot = null, down = null;
+function pick(e) { const r = renderer.domElement.getBoundingClientRect(); ptr.set((e.clientX - r.left) / r.width * 2 - 1, -(e.clientY - r.top) / r.height * 2 + 1); ray.setFromCamera(ptr, camera); const h = ray.intersectObjects(hits, false)[0]; return h ? h.object.userData.id : null; }
+renderer.domElement.addEventListener('pointermove', e => { hover = pick(e); renderer.domElement.style.cursor = hover ? 'pointer' : 'grab'; });
+renderer.domElement.addEventListener('pointerleave', () => hover = null);
+renderer.domElement.addEventListener('pointerdown', e => down = [e.clientX, e.clientY]);
+renderer.domElement.addEventListener('pointerup', e => { if (!down || Math.hypot(e.clientX - down[0], e.clientY - down[1]) > 6) return; const id = pick(e); if (id) H.open(id); });
+
+const wrap = a => Math.atan2(Math.sin(a), Math.cos(a));
+H.onOpen = id => { selected = id; const c = glow[id].p.c.clone().add(group.position); if (Math.hypot(c.x, c.z) > .05) { const want = controls.getAzimuthalAngle() - Math.atan2(c.x, c.z); targetRot = pivot.rotation.y + wrap(want - pivot.rotation.y); } else targetRot = null; };
+H.onClose = () => { selected = null; targetRot = null; };
+if (location.hash.startsWith('#find-')) H.onOpen(location.hash.slice(6));
+
+// ---- loop
+const v = new THREE.Vector3(), clock = new THREE.Clock();
+function frame() {
+  const t = clock.getElapsedTime();
+  if (targetRot !== null) pivot.rotation.y += (targetRot - pivot.rotation.y) * .06;
+  else if (!busy && !reduce && !selected) pivot.rotation.y += .002;
+  if (!reduce) pivot.rotation.z = Math.sin(t * .5) * .012;
+  controls.update();
+  const w = host.clientWidth, h = host.clientHeight;
+  for (const id in glow) {
+    const G = glow[id], on = id === selected || id === hover;
+    G.mat.emissiveIntensity = on ? 2.4 : 1.05 + (reduce ? 0 : Math.sin(t * 1.6 + G.phase) * .25);
+    G.core.material.opacity = on ? .3 : .12;
+    G.tag.classList.toggle('on', on);
+    if (on) { v.copy(G.p.c).applyMatrix4(group.matrixWorld).project(camera); G.tag.style.transform = `translate(${(v.x * .5 + .5) * w + G.p.r * 30 + 14}px,${(-v.y * .5 + .5) * h - 12}px)`; }
+  }
+  composer.render();
+  requestAnimationFrame(frame);
+}
+stage.classList.add('ready');
+requestAnimationFrame(frame);
+H.three = { renderer, camera, pivot, composer };
+}
+</script>
+</body>
+</html>

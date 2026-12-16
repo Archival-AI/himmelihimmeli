@@ -1,0 +1,3491 @@
+{
+  "count": 21,
+  "license": "CC BY 4.0",
+  "retrieved_at": "2026-12-07T12:59:29.884478+00:00",
+  "images": [
+    {
+      "id": "museovirasto.017F1A5E74DD21EDAA1E3C2CCE997B06",
+      "image_index": 0,
+      "title": "himmeli",
+      "record_url": "https://finna.fi/Record/museovirasto.017F1A5E74DD21EDAA1E3C2CCE997B06",
+      "image_url": "https://finna.fi/Cover/Show?source=Solr&id=museovirasto.017F1A5E74DD21EDAA1E3C2CCE997B06&index=0&size=master",
+      "rights": {
+        "copyright": "CC BY 4.0",
+        "link": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+        "description": [
+          "Tiedostoa voi käyttää vapaasti myös kaupallisesti. Tiedoston yhteydessä on mainittava tekijä ja/tai kuvaaja sekä kokoelman ja organisaation nimi. \n\nKäyttöohjeet:\n\nAineiston käyttäjä vastaa tekijänoikeuksien ja yksityisyyden suojan kunnioittamisesta. Henkilökuvien käyttö markkinoinnissa ja mainonnassa on kielletty ilman kuvassa olevan henkilön suostumusta. Käyttäjä vastaa lupien hankkimisesta tiedostoissa esiintyvien henkilöiden, teosten ja tavaramerkkien osalta.\n\nMuseovirasto pyrkii julkaisemansa tiedon oikeellisuuteen, mutta käyttäjä vastaa, että tiedot ovat oikein. Kokoelmiin liittyviä tietoja on kirjattu 1800-luvulta lähtien, joten joukossa voi olla virheitä tai sanoja ja ilmaisuja, joita ei nykyään pidetä hyväksyttävinä. Museovirasto ei hyväksy rasismia eikä syrjintää. \n\nKäyttäjä vastaa käyttötarkoituksen mukaisesta tiedostonkäsittelystä. Muokkauksista on hyvän tavan mukaisesti mainittava kuvan käytön yhteydessä. Jos ladattavan tiedoston ominaisuudet eivät ole riittävät tai jos huomaatte virheitä aineistoihin liittyvissä tiedoissa, pyydämme ottamaan yhteyttä Museoviraston lupa- ja kokoelmapalveluun (https://asiointi.museovirasto.fi/). Kaikkien aineistojen yhteydessä ei ole julkaistu siihen liittyvää tiedostoa.\n\nTeksti: Digitoituun aineistoon on mahdollista kohdistaa sanahakuja konekirjoitettujen aineistojen osalta, sillä tekstille on tehty digitoinnin yhteydessä optinen tekstintunnistus (OCR). Tekstintunnistukseen sisältyy aina virhemarginaali, joka kannattaa huomioida tutkittaessa digitoituja aineistoja sanahakujen avulla. Tekstintunnistus saattaa jättää tunnistamatta sanoja esimerkiksi alkuperäisen aineiston laadun tai fonttityyppien vuoksi.\n\n3D: FINNA-palvelussa on julkaistu 3D mallista verkkoesittämiseen soveltuva kevennetty versio."
+        ]
+      },
+      "license_conditions": "Attribution required",
+      "queries": [
+        "himmeli",
+        "jouluhimmeli",
+        "olkihimmeli",
+        "himmelit"
+      ],
+      "year": "1990",
+      "authors": {
+        "primary": {
+          "Hyvönen, Markku, kuvaaja": {
+            "role": [
+              "-"
+            ]
+          }
+        },
+        "secondary": [],
+        "corporate": []
+      },
+      "institutions": [
+        {
+          "value": "Museovirasto",
+          "translated": "Museovirasto"
+        }
+      ],
+      "summary": [
+        "fyysinen kuvaus: pysty"
+      ],
+      "subjects": [
+        [
+          "joulukoristeet"
+        ],
+        [
+          "olkityöt"
+        ],
+        [
+          "Suomi, Kauniainen, Kauniainen"
+        ]
+      ],
+      "events": {
+        "valmistus": [
+          {
+            "type": "valmistus",
+            "date": "valmistusaika 15.02.1990",
+            "methods": [],
+            "methodsExtended": [],
+            "materials": [],
+            "materialsExtended": [],
+            "places": [],
+            "actors": [
+              {
+                "name": "Hyvönen, Markku",
+                "role": "kuvaaja"
+              }
+            ],
+            "descriptions": []
+          }
+        ]
+      },
+      "key": "e122943a742266e4",
+      "local_file": "research/originals/e122943a742266e4.jpg",
+      "n": 0,
+      "output": "cutouts/himmeli_000.png",
+      "extraction": {
+        "n": 0,
+        "method": "studio",
+        "levels": [
+          10,
+          28
+        ],
+        "polygon": [
+          [
+            0.47,
+            0
+          ],
+          [
+            0.51,
+            0
+          ],
+          [
+            0.51,
+            0.07
+          ],
+          [
+            1,
+            0.43
+          ],
+          [
+            0.86,
+            0.66
+          ],
+          [
+            0.15,
+            0.67
+          ],
+          [
+            0,
+            0.48
+          ],
+          [
+            0.45,
+            0.08
+          ]
+        ],
+        "min_component": 8,
+        "review": "Retained after visual inspection; original pixels and native resolution preserved."
+      },
+      "original_size": [
+        861,
+        1200
+      ],
+      "output_size": [
+        864,
+        820
+      ],
+      "file": "himmeli_000.png",
+      "width": 864,
+      "height": 820,
+      "creator_credit": "Hyvönen, Markku, kuvaaja",
+      "institution": "Museovirasto",
+      "source_url": "https://finna.fi/Record/museovirasto.017F1A5E74DD21EDAA1E3C2CCE997B06",
+      "license": "CC BY 4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+      "modification": "Background removed; cropped",
+      "notes": "",
+      "attribution_fi": "Kuva: Hyvönen, Markku, kuvaaja / Kansatieteen kuvakokoelma / Museovirasto. Finna: https://finna.fi/Record/museovirasto.017F1A5E74DD21EDAA1E3C2CCE997B06. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi. Muokattu: tausta poistettu ja kuva rajattu.",
+      "sha256": "ffa645d1546604ba28d63cf8363201f5a87c34277605c2c0d19b290f87e8c8ff",
+      "collection": "Kansatieteen kuvakokoelma",
+      "include": true,
+      "finna_identifier": "KK5591:2",
+      "date": "1990-02-15",
+      "date_type": "photographed",
+      "place": "Kauniainen, Suomen Raamattuopisto",
+      "description_en": "Straw himmeli made by Aune Iitiä of Lappeenranta, 63 × 63 cm at its widest, with 7 cm cube edges. Photographed in a corridor of Suomen Raamattuopisto (the Finnish Bible Institute) before it was moved to attic storage for the summer.",
+      "attribution_photo_fi": "Kuva: Hyvönen, Markku, kuvaaja / Kansatieteen kuvakokoelma / Museovirasto. Finna: https://finna.fi/Record/museovirasto.017F1A5E74DD21EDAA1E3C2CCE997B06. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi."
+    },
+    {
+      "id": "museovirasto.631C063C15201AA81B3E68C5839FFE79",
+      "image_index": 0,
+      "title": "himmeli",
+      "record_url": "https://finna.fi/Record/museovirasto.631C063C15201AA81B3E68C5839FFE79",
+      "image_url": "https://finna.fi/Cover/Show?source=Solr&id=museovirasto.631C063C15201AA81B3E68C5839FFE79&index=0&size=master",
+      "rights": {
+        "copyright": "CC BY 4.0",
+        "link": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+        "description": [
+          "Tiedostoa voi käyttää vapaasti myös kaupallisesti. Tiedoston yhteydessä on mainittava tekijä ja/tai kuvaaja sekä kokoelman ja organisaation nimi. \n\nKäyttöohjeet:\n\nAineiston käyttäjä vastaa tekijänoikeuksien ja yksityisyyden suojan kunnioittamisesta. Henkilökuvien käyttö markkinoinnissa ja mainonnassa on kielletty ilman kuvassa olevan henkilön suostumusta. Käyttäjä vastaa lupien hankkimisesta tiedostoissa esiintyvien henkilöiden, teosten ja tavaramerkkien osalta.\n\nMuseovirasto pyrkii julkaisemansa tiedon oikeellisuuteen, mutta käyttäjä vastaa, että tiedot ovat oikein. Kokoelmiin liittyviä tietoja on kirjattu 1800-luvulta lähtien, joten joukossa voi olla virheitä tai sanoja ja ilmaisuja, joita ei nykyään pidetä hyväksyttävinä. Museovirasto ei hyväksy rasismia eikä syrjintää. \n\nKäyttäjä vastaa käyttötarkoituksen mukaisesta tiedostonkäsittelystä. Muokkauksista on hyvän tavan mukaisesti mainittava kuvan käytön yhteydessä. Jos ladattavan tiedoston ominaisuudet eivät ole riittävät tai jos huomaatte virheitä aineistoihin liittyvissä tiedoissa, pyydämme ottamaan yhteyttä Museoviraston lupa- ja kokoelmapalveluun (https://asiointi.museovirasto.fi/). Kaikkien aineistojen yhteydessä ei ole julkaistu siihen liittyvää tiedostoa.\n\nTeksti: Digitoituun aineistoon on mahdollista kohdistaa sanahakuja konekirjoitettujen aineistojen osalta, sillä tekstille on tehty digitoinnin yhteydessä optinen tekstintunnistus (OCR). Tekstintunnistukseen sisältyy aina virhemarginaali, joka kannattaa huomioida tutkittaessa digitoituja aineistoja sanahakujen avulla. Tekstintunnistus saattaa jättää tunnistamatta sanoja esimerkiksi alkuperäisen aineiston laadun tai fonttityyppien vuoksi.\n\n3D: FINNA-palvelussa on julkaistu 3D mallista verkkoesittämiseen soveltuva kevennetty versio."
+        ]
+      },
+      "license_conditions": "Attribution required",
+      "queries": [
+        "himmeli",
+        "jouluhimmeli",
+        "olkihimmeli",
+        "himmelit"
+      ],
+      "year": "1990",
+      "authors": {
+        "primary": {
+          "Hyvönen, Markku, kuvaaja": {
+            "role": [
+              "-"
+            ]
+          }
+        },
+        "secondary": [],
+        "corporate": []
+      },
+      "institutions": [
+        {
+          "value": "Museovirasto",
+          "translated": "Museovirasto"
+        }
+      ],
+      "summary": [
+        "fyysinen kuvaus: pysty"
+      ],
+      "subjects": [
+        [
+          "joulukoristeet"
+        ],
+        [
+          "olkityöt"
+        ],
+        [
+          "Suomi, Kauniainen, Kauniainen"
+        ]
+      ],
+      "events": {
+        "valmistus": [
+          {
+            "type": "valmistus",
+            "date": "valmistusaika 15.02.1990",
+            "methods": [],
+            "methodsExtended": [],
+            "materials": [],
+            "materialsExtended": [],
+            "places": [],
+            "actors": [
+              {
+                "name": "Hyvönen, Markku",
+                "role": "kuvaaja"
+              }
+            ],
+            "descriptions": []
+          }
+        ]
+      },
+      "key": "012831a3042e9bf0",
+      "local_file": "research/originals/012831a3042e9bf0.jpg",
+      "n": 1,
+      "output": "cutouts/himmeli_001.png",
+      "extraction": {
+        "n": 1,
+        "method": "studio",
+        "levels": [
+          10,
+          28
+        ],
+        "polygon": [
+          [
+            0.49,
+            0
+          ],
+          [
+            0.52,
+            0
+          ],
+          [
+            0.52,
+            0.19
+          ],
+          [
+            0.89,
+            0.49
+          ],
+          [
+            0.91,
+            0.73
+          ],
+          [
+            0.51,
+            0.85
+          ],
+          [
+            0.1,
+            0.71
+          ],
+          [
+            0.08,
+            0.49
+          ],
+          [
+            0.49,
+            0.19
+          ]
+        ],
+        "min_component": 8,
+        "review": "Retained after visual inspection; original pixels and native resolution preserved."
+      },
+      "original_size": [
+        845,
+        1200
+      ],
+      "output_size": [
+        697,
+        1022
+      ],
+      "file": "himmeli_001.png",
+      "width": 697,
+      "height": 1022,
+      "creator_credit": "Hyvönen, Markku, kuvaaja",
+      "institution": "Museovirasto",
+      "source_url": "https://finna.fi/Record/museovirasto.631C063C15201AA81B3E68C5839FFE79",
+      "license": "CC BY 4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+      "modification": "Background removed; cropped",
+      "notes": "",
+      "attribution_fi": "Kuva: Hyvönen, Markku, kuvaaja / Kansatieteen kuvakokoelma / Museovirasto. Finna: https://finna.fi/Record/museovirasto.631C063C15201AA81B3E68C5839FFE79. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi. Muokattu: tausta poistettu ja kuva rajattu.",
+      "sha256": "2ddfd3f7d4dab0bfa6df04df64b29c6c7f435b7bdab7c200d7f5ef5a2d88ef41",
+      "collection": "Kansatieteen kuvakokoelma",
+      "include": true,
+      "finna_identifier": "KK5591:4",
+      "date": "1990-02-15",
+      "date_type": "photographed",
+      "place": "Kauniainen, Suomen Raamattuopisto",
+      "description_en": "Straw himmeli made by Aune Iitiä of Lappeenranta; its largest cube has 20 cm sides. It hung in the entrance hall of Suomen Raamattuopisto and was to be moved to attic storage for the summer.",
+      "attribution_photo_fi": "Kuva: Hyvönen, Markku, kuvaaja / Kansatieteen kuvakokoelma / Museovirasto. Finna: https://finna.fi/Record/museovirasto.631C063C15201AA81B3E68C5839FFE79. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi."
+    },
+    {
+      "id": "museovirasto.27ABD5D74747DCA7430EDFA3DE16EF69",
+      "image_index": 0,
+      "title": "himmeli",
+      "record_url": "https://finna.fi/Record/museovirasto.27ABD5D74747DCA7430EDFA3DE16EF69",
+      "image_url": "https://finna.fi/Cover/Show?source=Solr&id=museovirasto.27ABD5D74747DCA7430EDFA3DE16EF69&index=0&size=master",
+      "rights": {
+        "copyright": "CC BY 4.0",
+        "link": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+        "description": [
+          "Tiedostoa voi käyttää vapaasti myös kaupallisesti. Tiedoston yhteydessä on mainittava tekijä ja/tai kuvaaja sekä kokoelman ja organisaation nimi. \n\nKäyttöohjeet:\n\nAineiston käyttäjä vastaa tekijänoikeuksien ja yksityisyyden suojan kunnioittamisesta. Henkilökuvien käyttö markkinoinnissa ja mainonnassa on kielletty ilman kuvassa olevan henkilön suostumusta. Käyttäjä vastaa lupien hankkimisesta tiedostoissa esiintyvien henkilöiden, teosten ja tavaramerkkien osalta.\n\nMuseovirasto pyrkii julkaisemansa tiedon oikeellisuuteen, mutta käyttäjä vastaa, että tiedot ovat oikein. Kokoelmiin liittyviä tietoja on kirjattu 1800-luvulta lähtien, joten joukossa voi olla virheitä tai sanoja ja ilmaisuja, joita ei nykyään pidetä hyväksyttävinä. Museovirasto ei hyväksy rasismia eikä syrjintää. \n\nKäyttäjä vastaa käyttötarkoituksen mukaisesta tiedostonkäsittelystä. Muokkauksista on hyvän tavan mukaisesti mainittava kuvan käytön yhteydessä. Jos ladattavan tiedoston ominaisuudet eivät ole riittävät tai jos huomaatte virheitä aineistoihin liittyvissä tiedoissa, pyydämme ottamaan yhteyttä Museoviraston lupa- ja kokoelmapalveluun (https://asiointi.museovirasto.fi/). Kaikkien aineistojen yhteydessä ei ole julkaistu siihen liittyvää tiedostoa.\n\nTeksti: Digitoituun aineistoon on mahdollista kohdistaa sanahakuja konekirjoitettujen aineistojen osalta, sillä tekstille on tehty digitoinnin yhteydessä optinen tekstintunnistus (OCR). Tekstintunnistukseen sisältyy aina virhemarginaali, joka kannattaa huomioida tutkittaessa digitoituja aineistoja sanahakujen avulla. Tekstintunnistus saattaa jättää tunnistamatta sanoja esimerkiksi alkuperäisen aineiston laadun tai fonttityyppien vuoksi.\n\n3D: FINNA-palvelussa on julkaistu 3D mallista verkkoesittämiseen soveltuva kevennetty versio."
+        ]
+      },
+      "license_conditions": "Attribution required",
+      "queries": [
+        "himmeli",
+        "jouluhimmeli",
+        "olkihimmeli",
+        "himmelit"
+      ],
+      "year": "1990",
+      "authors": {
+        "primary": {
+          "Hyvönen, Markku, kuvaaja": {
+            "role": [
+              "-"
+            ]
+          }
+        },
+        "secondary": [],
+        "corporate": []
+      },
+      "institutions": [
+        {
+          "value": "Museovirasto",
+          "translated": "Museovirasto"
+        }
+      ],
+      "summary": [
+        "fyysinen kuvaus: pysty"
+      ],
+      "subjects": [
+        [
+          "joulukoristeet"
+        ],
+        [
+          "olkityöt"
+        ],
+        [
+          "Suomi, Kauniainen, Kauniainen"
+        ]
+      ],
+      "events": {
+        "valmistus": [
+          {
+            "type": "valmistus",
+            "date": "valmistusaika 15.02.1990",
+            "methods": [],
+            "methodsExtended": [],
+            "materials": [],
+            "materialsExtended": [],
+            "places": [],
+            "actors": [
+              {
+                "name": "Hyvönen, Markku",
+                "role": "kuvaaja"
+              }
+            ],
+            "descriptions": []
+          }
+        ]
+      },
+      "key": "dd0cf3fb72a19f46",
+      "local_file": "research/originals/dd0cf3fb72a19f46.jpg",
+      "n": 12,
+      "output": "cutouts/himmeli_012.png",
+      "extraction": {
+        "n": 12,
+        "method": "studio",
+        "levels": [
+          10,
+          28
+        ],
+        "polygon": [
+          [
+            0.47,
+            0
+          ],
+          [
+            0.51,
+            0
+          ],
+          [
+            0.53,
+            0.05
+          ],
+          [
+            0.86,
+            0.27
+          ],
+          [
+            0.99,
+            0.44
+          ],
+          [
+            0.99,
+            0.62
+          ],
+          [
+            0.66,
+            0.91
+          ],
+          [
+            0.4,
+            0.91
+          ],
+          [
+            0.06,
+            0.64
+          ],
+          [
+            0.06,
+            0.4
+          ],
+          [
+            0.45,
+            0.05
+          ]
+        ],
+        "min_component": 8,
+        "review": "Retained after visual inspection; original pixels and native resolution preserved."
+      },
+      "original_size": [
+        856,
+        1200
+      ],
+      "output_size": [
+        754,
+        1075
+      ],
+      "file": "himmeli_012.png",
+      "width": 754,
+      "height": 1075,
+      "creator_credit": "Hyvönen, Markku, kuvaaja",
+      "institution": "Museovirasto",
+      "source_url": "https://finna.fi/Record/museovirasto.27ABD5D74747DCA7430EDFA3DE16EF69",
+      "license": "CC BY 4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+      "modification": "Background removed; cropped",
+      "notes": "",
+      "attribution_fi": "Kuva: Hyvönen, Markku, kuvaaja / Kansatieteen kuvakokoelma / Museovirasto. Finna: https://finna.fi/Record/museovirasto.27ABD5D74747DCA7430EDFA3DE16EF69. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi. Muokattu: tausta poistettu ja kuva rajattu.",
+      "sha256": "69d9cfa6cfb193ef36011b9fe13e5c399e1b81041bbf4e90acd6a123e7c6c3ad",
+      "collection": "Kansatieteen kuvakokoelma",
+      "include": true,
+      "finna_identifier": "KK5591:3",
+      "date": "1990-02-15",
+      "date_type": "photographed",
+      "place": "Kauniainen, Suomen Raamattuopisto",
+      "description_en": "Straw himmeli made by Aune Iitiä of Lappeenranta; its large central cube has 43 cm sides. Photographed in the dining hall of Suomen Raamattuopisto.",
+      "attribution_photo_fi": "Kuva: Hyvönen, Markku, kuvaaja / Kansatieteen kuvakokoelma / Museovirasto. Finna: https://finna.fi/Record/museovirasto.27ABD5D74747DCA7430EDFA3DE16EF69. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi."
+    },
+    {
+      "id": "museovirasto.EAD3349BDFB205A944697B8ADEBA953D",
+      "image_index": 0,
+      "title": "himmeli",
+      "record_url": "https://finna.fi/Record/museovirasto.EAD3349BDFB205A944697B8ADEBA953D",
+      "image_url": "https://finna.fi/Cover/Show?source=Solr&id=museovirasto.EAD3349BDFB205A944697B8ADEBA953D&index=0&size=master",
+      "rights": {
+        "copyright": "CC BY 4.0",
+        "link": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+        "description": [
+          "Tiedostoa voi käyttää vapaasti myös kaupallisesti. Tiedoston yhteydessä on mainittava tekijä ja/tai kuvaaja sekä kokoelman ja organisaation nimi. \n\nKäyttöohjeet:\n\nAineiston käyttäjä vastaa tekijänoikeuksien ja yksityisyyden suojan kunnioittamisesta. Henkilökuvien käyttö markkinoinnissa ja mainonnassa on kielletty ilman kuvassa olevan henkilön suostumusta. Käyttäjä vastaa lupien hankkimisesta tiedostoissa esiintyvien henkilöiden, teosten ja tavaramerkkien osalta.\n\nMuseovirasto pyrkii julkaisemansa tiedon oikeellisuuteen, mutta käyttäjä vastaa, että tiedot ovat oikein. Kokoelmiin liittyviä tietoja on kirjattu 1800-luvulta lähtien, joten joukossa voi olla virheitä tai sanoja ja ilmaisuja, joita ei nykyään pidetä hyväksyttävinä. Museovirasto ei hyväksy rasismia eikä syrjintää. \n\nKäyttäjä vastaa käyttötarkoituksen mukaisesta tiedostonkäsittelystä. Muokkauksista on hyvän tavan mukaisesti mainittava kuvan käytön yhteydessä. Jos ladattavan tiedoston ominaisuudet eivät ole riittävät tai jos huomaatte virheitä aineistoihin liittyvissä tiedoissa, pyydämme ottamaan yhteyttä Museoviraston lupa- ja kokoelmapalveluun (https://asiointi.museovirasto.fi/). Kaikkien aineistojen yhteydessä ei ole julkaistu siihen liittyvää tiedostoa.\n\nTeksti: Digitoituun aineistoon on mahdollista kohdistaa sanahakuja konekirjoitettujen aineistojen osalta, sillä tekstille on tehty digitoinnin yhteydessä optinen tekstintunnistus (OCR). Tekstintunnistukseen sisältyy aina virhemarginaali, joka kannattaa huomioida tutkittaessa digitoituja aineistoja sanahakujen avulla. Tekstintunnistus saattaa jättää tunnistamatta sanoja esimerkiksi alkuperäisen aineiston laadun tai fonttityyppien vuoksi.\n\n3D: FINNA-palvelussa on julkaistu 3D mallista verkkoesittämiseen soveltuva kevennetty versio."
+        ]
+      },
+      "license_conditions": "Attribution required",
+      "queries": [
+        "himmeli",
+        "jouluhimmeli",
+        "olkihimmeli",
+        "himmelit"
+      ],
+      "year": "1990",
+      "authors": {
+        "primary": {
+          "Hyvönen, Markku, kuvaaja": {
+            "role": [
+              "-"
+            ]
+          }
+        },
+        "secondary": [],
+        "corporate": []
+      },
+      "institutions": [
+        {
+          "value": "Museovirasto",
+          "translated": "Museovirasto"
+        }
+      ],
+      "summary": [
+        "fyysinen kuvaus: pysty"
+      ],
+      "subjects": [
+        [
+          "joulukoristeet"
+        ],
+        [
+          "olkityöt"
+        ],
+        [
+          "Suomi, Kauniainen, Kauniainen"
+        ]
+      ],
+      "events": {
+        "valmistus": [
+          {
+            "type": "valmistus",
+            "date": "valmistusaika 15.02.1990",
+            "methods": [],
+            "methodsExtended": [],
+            "materials": [],
+            "materialsExtended": [],
+            "places": [],
+            "actors": [
+              {
+                "name": "Hyvönen, Markku",
+                "role": "kuvaaja"
+              }
+            ],
+            "descriptions": []
+          }
+        ]
+      },
+      "key": "4d3754aeaf66cc27",
+      "local_file": "research/originals/4d3754aeaf66cc27.jpg",
+      "n": 13,
+      "output": "cutouts/himmeli_013.png",
+      "extraction": {
+        "n": 13,
+        "method": "studio",
+        "levels": [
+          10,
+          28
+        ],
+        "polygon": [
+          [
+            0.52,
+            0
+          ],
+          [
+            0.55,
+            0
+          ],
+          [
+            0.55,
+            0.12
+          ],
+          [
+            0.93,
+            0.48
+          ],
+          [
+            0.92,
+            0.54
+          ],
+          [
+            0.7,
+            0.57
+          ],
+          [
+            0.74,
+            0.84
+          ],
+          [
+            0.25,
+            0.84
+          ],
+          [
+            0.26,
+            0.57
+          ],
+          [
+            0.12,
+            0.5
+          ],
+          [
+            0.16,
+            0.42
+          ],
+          [
+            0.52,
+            0.12
+          ]
+        ],
+        "min_component": 8,
+        "review": "Retained after visual inspection; original pixels and native resolution preserved."
+      },
+      "original_size": [
+        846,
+        1200
+      ],
+      "output_size": [
+        674,
+        1021
+      ],
+      "file": "himmeli_013.png",
+      "width": 674,
+      "height": 1021,
+      "creator_credit": "Hyvönen, Markku, kuvaaja",
+      "institution": "Museovirasto",
+      "source_url": "https://finna.fi/Record/museovirasto.EAD3349BDFB205A944697B8ADEBA953D",
+      "license": "CC BY 4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+      "modification": "Background removed; cropped",
+      "notes": "",
+      "attribution_fi": "Kuva: Hyvönen, Markku, kuvaaja / Kansatieteen kuvakokoelma / Museovirasto. Finna: https://finna.fi/Record/museovirasto.EAD3349BDFB205A944697B8ADEBA953D. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi. Muokattu: tausta poistettu ja kuva rajattu.",
+      "sha256": "9916e423bedd0963167a359159745b954d1f13907cc9dcc4d7b5c8283ea1c3ec",
+      "collection": "Kansatieteen kuvakokoelma",
+      "include": true,
+      "finna_identifier": "KK5591:6",
+      "date": "1990-02-15",
+      "date_type": "photographed",
+      "place": "Kauniainen, Suomen Raamattuopisto",
+      "description_en": "Round straw himmeli, 27 cm across and 50 cm tall, with ears of grain on the top and bottom rings. Made by a student named Kuisma and still hanging in the maker's room at Suomen Raamattuopisto.",
+      "attribution_photo_fi": "Kuva: Hyvönen, Markku, kuvaaja / Kansatieteen kuvakokoelma / Museovirasto. Finna: https://finna.fi/Record/museovirasto.EAD3349BDFB205A944697B8ADEBA953D. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi."
+    },
+    {
+      "id": "siiri.urn:nbn:fi-vapriikkihttp%3A%2F%2Fmuseosiiri.tampere.fi%3A8080%2FVALOKUVA%2Fcontent%2FSIR_EXEC%2Fimages%2Fprimary%2F20070509%2F11787137000660.jpg",
+      "image_index": 0,
+      "title": "Himmeli",
+      "record_url": "https://finna.fi/Record/siiri.urn%3Anbn%3Afi-vapriikkihttp%253A%252F%252Fmuseosiiri.tampere.fi%253A8080%252FVALOKUVA%252Fcontent%252FSIR_EXEC%252Fimages%252Fprimary%252F20070509%252F11787137000660.jpg",
+      "image_url": "https://finna.fi/Cover/Show?source=Solr&id=siiri.urn%3Anbn%3Afi-vapriikkihttp%253A%252F%252Fmuseosiiri.tampere.fi%253A8080%252FVALOKUVA%252Fcontent%252FSIR_EXEC%252Fimages%252Fprimary%252F20070509%252F11787137000660.jpg&index=0&size=master",
+      "rights": {
+        "copyright": "CC BY 4.0",
+        "link": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+        "description": [
+          "Vapriikin kuva-arkiston Finna-palvelussa julkaistuja kuvia voi käyttää vapaasti. Kuvan käyttäjällä on vastuu mm. tekijänoikeuksien ja yksityisyyden suojan kunnioittamisesta. Esimerkiksi henkilökuvien käyttö markkinoinnissa ja/tai mainonnassa on kielletty ilman kuvassa olevan henkilön suostumusta. Kuvan yhteydessä on mainittava Vapriikin kuva-arkisto ja kuvaaja (jos tiedossa). Palvelussa olevista kuvista osa on pieniresoluutioisia. Jos ladattavan tiedoston ominaisuudet eivät ole riittävät, ota yhteyttä Vapriikin kuva-arkistoon: kuva-arkisto@tampere.fi"
+        ]
+      },
+      "license_conditions": "Attribution required",
+      "queries": [
+        "himmeli",
+        "himmelit"
+      ],
+      "year": "1969",
+      "authors": {
+        "primary": {
+          "Ensio Kauppila, valokuvaaja": {
+            "role": [
+              "-"
+            ]
+          }
+        },
+        "secondary": [],
+        "corporate": []
+      },
+      "institutions": [
+        {
+          "value": "Vapriikin kuva-arkisto",
+          "translated": "Vapriikin kuva-arkisto"
+        }
+      ],
+      "summary": [],
+      "subjects": [
+        [
+          "mainoskuvat"
+        ],
+        [
+          "arkistokuva"
+        ]
+      ],
+      "events": {
+        "valmistus": [
+          {
+            "type": "valmistus",
+            "date": "1969-1969",
+            "methods": [],
+            "methodsExtended": [],
+            "materials": [],
+            "materialsExtended": [],
+            "places": [
+              "Tampere, Suomi"
+            ],
+            "actors": [
+              {
+                "name": "Ensio Kauppila",
+                "role": "valokuvaaja"
+              }
+            ],
+            "descriptions": []
+          }
+        ]
+      },
+      "key": "5abfb211aa436e3d",
+      "local_file": "research/originals/5abfb211aa436e3d.jpg",
+      "n": 18,
+      "output": "cutouts/himmeli_018.png",
+      "extraction": {
+        "n": 18,
+        "method": "light",
+        "levels": [
+          22,
+          65
+        ],
+        "absolute": 110,
+        "polygon": [
+          [
+            0.5,
+            0
+          ],
+          [
+            0.53,
+            0
+          ],
+          [
+            0.89,
+            0.55
+          ],
+          [
+            0.84,
+            0.99
+          ],
+          [
+            0.69,
+            0.99
+          ],
+          [
+            0.68,
+            0.77
+          ],
+          [
+            0.47,
+            0.87
+          ],
+          [
+            0.25,
+            0.98
+          ],
+          [
+            0.14,
+            0.95
+          ],
+          [
+            0.1,
+            0.55
+          ]
+        ],
+        "review": "Retained after visual inspection; original pixels and native resolution preserved."
+      },
+      "original_size": [
+        3152,
+        2904
+      ],
+      "output_size": [
+        2413,
+        2862
+      ],
+      "file": "himmeli_018.png",
+      "width": 2413,
+      "height": 2862,
+      "creator_credit": "Ensio Kauppila, valokuvaaja",
+      "institution": "Vapriikin kuva-arkisto",
+      "source_url": "https://finna.fi/Record/siiri.urn%3Anbn%3Afi-vapriikkihttp%253A%252F%252Fmuseosiiri.tampere.fi%253A8080%252FVALOKUVA%252Fcontent%252FSIR_EXEC%252Fimages%252Fprimary%252F20070509%252F11787137000660.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+      "modification": "Background removed; cropped",
+      "notes": "",
+      "attribution_fi": "Kuva: Ensio Kauppila, valokuvaaja / Vapriikin kuva-arkisto. Finna: https://finna.fi/Record/siiri.urn%3Anbn%3Afi-vapriikkihttp%253A%252F%252Fmuseosiiri.tampere.fi%253A8080%252FVALOKUVA%252Fcontent%252FSIR_EXEC%252Fimages%252Fprimary%252F20070509%252F11787137000660.jpg. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi. Muokattu: tausta poistettu ja kuva rajattu.",
+      "sha256": "a49ea4cc9d8f24b1bca48dd76b7612179a470dedec98c508433d6b302f165387",
+      "collection": null,
+      "include": true,
+      "date": "1969",
+      "date_type": "photographed",
+      "place": "Tampere",
+      "attribution_photo_fi": "Kuva: Ensio Kauppila, valokuvaaja / Vapriikin kuva-arkisto. Finna: https://finna.fi/Record/siiri.urn%3Anbn%3Afi-vapriikkihttp%253A%252F%252Fmuseosiiri.tampere.fi%253A8080%252FVALOKUVA%252Fcontent%252FSIR_EXEC%252Fimages%252Fprimary%252F20070509%252F11787137000660.jpg. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi."
+    },
+    {
+      "id": "tmk.175464817854300",
+      "image_index": 0,
+      "title": "himmeli",
+      "record_url": "https://finna.fi/Record/tmk.175464817854300",
+      "image_url": "https://finna.fi/Cover/Show?source=Solr&id=tmk.175464817854300&index=0&size=master",
+      "rights": {
+        "copyright": "CC BY 4.0",
+        "link": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+        "rightsHolders": [
+          {
+            "name": "Koskipirtti ja Museotalo"
+          }
+        ],
+        "creditLine": "Ari Kiiskinen"
+      },
+      "license_conditions": "Attribution required",
+      "queries": [
+        "himmeli",
+        "jouluhimmeli",
+        "olkihimmeli",
+        "himmelit"
+      ],
+      "year": null,
+      "authors": {
+        "primary": [],
+        "secondary": [],
+        "corporate": []
+      },
+      "institutions": [
+        {
+          "value": "Koskipirtti ja Museotalo",
+          "translated": "Koskipirtti ja Museotalo"
+        }
+      ],
+      "summary": [
+        "fyysinen kuvaus: Eripituisista oljista koottu himmeli, jossa erikokoisia kaksoispyramidimuotoja. Keskellä, pitkien olkien sisäpuolella pienempi himmelirakennelma."
+      ],
+      "subjects": [
+        [
+          "himmelit"
+        ],
+        [
+          "joulukoristeet"
+        ],
+        [
+          "koriste-esineet"
+        ],
+        [
+          "olkityöt"
+        ]
+      ],
+      "events": {
+        "valmistus": [
+          {
+            "type": "valmistus",
+            "methods": [
+              "käsityö"
+            ],
+            "methodsExtended": [
+              {
+                "data": "käsityö"
+              }
+            ],
+            "materials": [],
+            "materialsExtended": [],
+            "places": [],
+            "actors": [],
+            "descriptions": []
+          },
+          {
+            "type": "valmistus",
+            "methods": [],
+            "methodsExtended": [],
+            "materials": [
+              "kasvimateriaali (materiaali)",
+              "olki (materiaalin työstö)",
+              "lanka (materiaali)",
+              "liittäminen kokoaminen (tekniikka)"
+            ],
+            "materialsExtended": [
+              {
+                "data": "kasvimateriaali (materiaali)"
+              },
+              {
+                "data": "olki (materiaalin työstö)"
+              },
+              {
+                "data": "lanka (materiaali)"
+              },
+              {
+                "data": "liittäminen kokoaminen (tekniikka)"
+              }
+            ],
+            "places": [],
+            "actors": [],
+            "descriptions": []
+          }
+        ],
+        "käyttö": [
+          {
+            "type": "käyttö",
+            "methods": [],
+            "methodsExtended": [],
+            "materials": [],
+            "materialsExtended": [],
+            "places": [],
+            "actors": [
+              {
+                "name": "Lauri Jäntti",
+                "role": "omistaja"
+              }
+            ],
+            "descriptions": []
+          }
+        ]
+      },
+      "key": "bbf7b6b26f55527a",
+      "local_file": "research/originals/bbf7b6b26f55527a.jpg",
+      "n": 25,
+      "output": "cutouts/himmeli_025.png",
+      "extraction": {
+        "n": 25,
+        "method": "gold",
+        "levels": [
+          10,
+          25
+        ],
+        "polygon": [
+          [
+            0.47,
+            0.02
+          ],
+          [
+            0.5,
+            0.02
+          ],
+          [
+            0.95,
+            0.68
+          ],
+          [
+            0.93,
+            0.87
+          ],
+          [
+            0.67,
+            0.89
+          ],
+          [
+            0.67,
+            0.97
+          ],
+          [
+            0.27,
+            0.97
+          ],
+          [
+            0.27,
+            0.89
+          ],
+          [
+            0.03,
+            0.88
+          ],
+          [
+            0.02,
+            0.68
+          ]
+        ],
+        "local": true,
+        "review": "Retained after visual inspection; original pixels and native resolution preserved."
+      },
+      "original_size": [
+        2073,
+        2194
+      ],
+      "output_size": [
+        1919,
+        2085
+      ],
+      "file": "himmeli_025.png",
+      "width": 1919,
+      "height": 2085,
+      "creator_credit": "Ari Kiiskinen",
+      "institution": "Koskipirtti ja Museotalo",
+      "source_url": "https://finna.fi/Record/tmk.175464817854300",
+      "license": "CC BY 4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+      "modification": "Background removed; cropped",
+      "notes": "Dark golden straw tones preserved from the source; easiest to see on a light background.",
+      "attribution_fi": "Kuva: Ari Kiiskinen / Koskipirtti ja Museotalo. Finna: https://finna.fi/Record/tmk.175464817854300. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi. Muokattu: tausta poistettu ja kuva rajattu.",
+      "sha256": "a3307378985fbdd90a3b97548cd238bc080bf9bff0d0d3090f280d4fddb7dfe4",
+      "collection": null,
+      "include": false,
+      "exclude_reason": "No date in the Finna record (object record, Koskipirtti ja Museotalo).",
+      "date": null,
+      "date_type": null,
+      "attribution_photo_fi": "Kuva: Ari Kiiskinen / Koskipirtti ja Museotalo. Finna: https://finna.fi/Record/tmk.175464817854300. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi."
+    },
+    {
+      "id": "siiri.urn:nbn:fi-vapriikkihttp%3A%2F%2Fmuseosiiri.tampere.fi%3A8080%2FVALOKUVA%2Fcontent%2FSIR_EXEC%2Fimages%2Fprimary%2F20070509%2F11787137288430.jpg",
+      "image_index": 0,
+      "title": "Himmeli negatiivikuvana",
+      "record_url": "https://finna.fi/Record/siiri.urn%3Anbn%3Afi-vapriikkihttp%253A%252F%252Fmuseosiiri.tampere.fi%253A8080%252FVALOKUVA%252Fcontent%252FSIR_EXEC%252Fimages%252Fprimary%252F20070509%252F11787137288430.jpg",
+      "image_url": "https://finna.fi/Cover/Show?source=Solr&id=siiri.urn%3Anbn%3Afi-vapriikkihttp%253A%252F%252Fmuseosiiri.tampere.fi%253A8080%252FVALOKUVA%252Fcontent%252FSIR_EXEC%252Fimages%252Fprimary%252F20070509%252F11787137288430.jpg&index=0&size=master",
+      "rights": {
+        "copyright": "CC BY 4.0",
+        "link": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+        "description": [
+          "Vapriikin kuva-arkiston Finna-palvelussa julkaistuja kuvia voi käyttää vapaasti. Kuvan käyttäjällä on vastuu mm. tekijänoikeuksien ja yksityisyyden suojan kunnioittamisesta. Esimerkiksi henkilökuvien käyttö markkinoinnissa ja/tai mainonnassa on kielletty ilman kuvassa olevan henkilön suostumusta. Kuvan yhteydessä on mainittava Vapriikin kuva-arkisto ja kuvaaja (jos tiedossa). Palvelussa olevista kuvista osa on pieniresoluutioisia. Jos ladattavan tiedoston ominaisuudet eivät ole riittävät, ota yhteyttä Vapriikin kuva-arkistoon: kuva-arkisto@tampere.fi"
+        ]
+      },
+      "license_conditions": "Attribution required",
+      "queries": [
+        "himmeli",
+        "himmelit"
+      ],
+      "year": "1969",
+      "authors": {
+        "primary": {
+          "Ensio Kauppila, valokuvaaja": {
+            "role": [
+              "-"
+            ]
+          }
+        },
+        "secondary": [],
+        "corporate": []
+      },
+      "institutions": [
+        {
+          "value": "Vapriikin kuva-arkisto",
+          "translated": "Vapriikin kuva-arkisto"
+        }
+      ],
+      "summary": [],
+      "subjects": [
+        [
+          "mainoskuvat"
+        ],
+        [
+          "arkistokuva"
+        ]
+      ],
+      "events": {
+        "valmistus": [
+          {
+            "type": "valmistus",
+            "date": "1969-1969",
+            "methods": [],
+            "methodsExtended": [],
+            "materials": [],
+            "materialsExtended": [],
+            "places": [
+              "Tampere, Suomi"
+            ],
+            "actors": [
+              {
+                "name": "Ensio Kauppila",
+                "role": "valokuvaaja"
+              }
+            ],
+            "descriptions": []
+          }
+        ]
+      },
+      "key": "b152da2649903436",
+      "local_file": "research/originals/b152da2649903436.jpg",
+      "n": 38,
+      "output": "cutouts/himmeli_038.png",
+      "extraction": {
+        "n": 38,
+        "method": "dark",
+        "levels": [
+          22,
+          65
+        ],
+        "polygon": [
+          [
+            0.49,
+            0
+          ],
+          [
+            0.51,
+            0
+          ],
+          [
+            0.92,
+            0.57
+          ],
+          [
+            0.85,
+            0.98
+          ],
+          [
+            0.63,
+            0.96
+          ],
+          [
+            0.5,
+            0.88
+          ],
+          [
+            0.24,
+            0.97
+          ],
+          [
+            0.1,
+            0.98
+          ],
+          [
+            0.08,
+            0.55
+          ]
+        ],
+        "note": "Archive negative image; original polarity preserved.",
+        "review": "Retained after visual inspection; original pixels and native resolution preserved."
+      },
+      "original_size": [
+        2958,
+        2860
+      ],
+      "output_size": [
+        2455,
+        2793
+      ],
+      "file": "himmeli_038.png",
+      "width": 2455,
+      "height": 2793,
+      "creator_credit": "Ensio Kauppila, valokuvaaja",
+      "institution": "Vapriikin kuva-arkisto",
+      "source_url": "https://finna.fi/Record/siiri.urn%3Anbn%3Afi-vapriikkihttp%253A%252F%252Fmuseosiiri.tampere.fi%253A8080%252FVALOKUVA%252Fcontent%252FSIR_EXEC%252Fimages%252Fprimary%252F20070509%252F11787137288430.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+      "modification": "Background removed; cropped",
+      "notes": "Archive negative image; original polarity preserved.",
+      "attribution_fi": "Kuva: Ensio Kauppila, valokuvaaja / Vapriikin kuva-arkisto. Finna: https://finna.fi/Record/siiri.urn%3Anbn%3Afi-vapriikkihttp%253A%252F%252Fmuseosiiri.tampere.fi%253A8080%252FVALOKUVA%252Fcontent%252FSIR_EXEC%252Fimages%252Fprimary%252F20070509%252F11787137288430.jpg. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi. Muokattu: tausta poistettu ja kuva rajattu.",
+      "sha256": "b3b6d9c6663f7908bc4ad06d0a1cf1d1b7706bc8f8b8910be5cea5c32e692369",
+      "collection": null,
+      "include": true,
+      "date": "1969",
+      "date_type": "photographed",
+      "place": "Tampere",
+      "attribution_photo_fi": "Kuva: Ensio Kauppila, valokuvaaja / Vapriikin kuva-arkisto. Finna: https://finna.fi/Record/siiri.urn%3Anbn%3Afi-vapriikkihttp%253A%252F%252Fmuseosiiri.tampere.fi%253A8080%252FVALOKUVA%252Fcontent%252FSIR_EXEC%252Fimages%252Fprimary%252F20070509%252F11787137288430.jpg. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi."
+    },
+    {
+      "id": "ksm.169512498060200",
+      "image_index": 0,
+      "title": "jouluinen olkihimmeli; himmeli; olkihimmeli",
+      "record_url": "https://finna.fi/Record/ksm.169512498060200",
+      "image_url": "https://finna.fi/Cover/Show?source=Solr&id=ksm.169512498060200&index=0&size=master",
+      "rights": {
+        "copyright": "CC BY 4.0",
+        "link": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+        "rightsHolders": [
+          {
+            "name": "Keski-Suomen museo"
+          }
+        ],
+        "creditLine": "Suhonen Sirpa\n\t\t\t\t\t\t\t\t\t\t, kuvaaja",
+        "description": [
+          "Finna-palvelussa julkaistuja Keski-Suomen museon valokuvia voi käyttää vapaasti. Kuvan yhteydessä on mainittava kuvaajan nimi (jos tiedossa) ja Keski-Suomen museo.  Finnassa näytettävät kuvat lisensoidaan Nimeä 4.0 Kansainvälinen (CC BY 4.0) -lisenssillä. Palvelussa näytettävät kuvat eivät ole painokelpoisia. Jos tarvitset painokelpoisen kuvan, ota yhteyttä kuvan omistavaan organisaatioon https://www.jyvaskyla.fi/keskisuomenmuseo/tietopalvelu."
+        ]
+      },
+      "license_conditions": "Attribution required",
+      "queries": [
+        "himmeli",
+        "jouluhimmeli",
+        "olkihimmeli",
+        "himmelit"
+      ],
+      "year": "1987",
+      "authors": {
+        "primary": [],
+        "secondary": [],
+        "corporate": []
+      },
+      "institutions": [
+        {
+          "value": "Keski-Suomen museo",
+          "translated": "Keski-Suomen museo"
+        }
+      ],
+      "summary": [
+        "fyysinen kuvaus: Oljesta valmistettu koristeellinen himmeli. Himmeli on koottu 7 cm pituisista saman paksuisista olkiputkista, joista muodostetaan yksittäinen tahokas. Ylimmän tahokkaan kulmiin on alettu rakentaa neljää tahokasta jne. lopulta jokaisella sivulla on viisi tahokasta vierekkäin.  Lopuksi alumpien tahokkaiden alareunaan on kiinnitetty 2 cm pituinen suora olkiputki, jonka alareunaan kiinnittyy pienempien 6 cm putkisten tahokkaiden rivistö. Himmeli näyttää ikään kuin se olisi rakenteellinen terävä pyramidi.",
+        "sisällönkuvailu: Olkiputkista valmistettu jouluhimmeli."
+      ],
+      "subjects": [
+        [
+          "himmelit"
+        ],
+        [
+          "olkityöt"
+        ],
+        [
+          "joulukoristeet"
+        ],
+        [
+          "koriste-esineet"
+        ],
+        [
+          "askartelu"
+        ]
+      ],
+      "events": {
+        "valmistus": [
+          {
+            "type": "valmistus",
+            "date": "valmistusaika\n1987-1988 (arvio)",
+            "methods": [],
+            "methodsExtended": [],
+            "materials": [
+              "olki",
+              "puuvilla",
+              "käsityö"
+            ],
+            "materialsExtended": [
+              {
+                "data": "olki"
+              },
+              {
+                "data": "puuvilla"
+              },
+              {
+                "data": "käsityö"
+              }
+            ],
+            "places": [
+              "valmistuspaikka Jyväskylä"
+            ],
+            "actors": [],
+            "descriptions": []
+          }
+        ],
+        "käyttö": [
+          {
+            "type": "käyttö",
+            "date": "käyttöaika\n1988-2022",
+            "methods": [],
+            "methodsExtended": [],
+            "materials": [],
+            "materialsExtended": [],
+            "places": [
+              "käyttöpaikka Jyväskylä"
+            ],
+            "actors": [],
+            "descriptions": [
+              "joulukoriste"
+            ],
+            "description": "joulukoriste"
+          }
+        ]
+      },
+      "key": "13b893861f9ebabc",
+      "local_file": "research/originals/13b893861f9ebabc.jpg",
+      "n": 139,
+      "output": "cutouts/himmeli_139.png",
+      "extraction": {
+        "n": 139,
+        "method": "gold",
+        "levels": [
+          10,
+          28
+        ],
+        "polygon": [
+          [
+            0.46,
+            0
+          ],
+          [
+            0.49,
+            0
+          ],
+          [
+            0.96,
+            0.55
+          ],
+          [
+            0.91,
+            0.87
+          ],
+          [
+            0.47,
+            0.98
+          ],
+          [
+            0.03,
+            0.85
+          ],
+          [
+            0.03,
+            0.53
+          ]
+        ],
+        "min_component": 7,
+        "review": "Retained after visual inspection; original pixels and native resolution preserved."
+      },
+      "original_size": [
+        1500,
+        1381
+      ],
+      "output_size": [
+        1318,
+        1332
+      ],
+      "file": "himmeli_139.png",
+      "width": 1318,
+      "height": 1332,
+      "creator_credit": "Suhonen, Sirpa, kuvaaja",
+      "institution": "Keski-Suomen museo",
+      "source_url": "https://finna.fi/Record/ksm.169512498060200",
+      "license": "CC BY 4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+      "modification": "Background removed; cropped",
+      "notes": "",
+      "attribution_fi": "Kuva: Suhonen, Sirpa, kuvaaja / Keski-Suomen museo. Finna: https://finna.fi/Record/ksm.169512498060200. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi. Muokattu: tausta poistettu ja kuva rajattu.",
+      "sha256": "2ce0ffcf5aad87d5249193711982a7c242030c8375aa645da74d7679a10db854",
+      "collection": null,
+      "include": true,
+      "date": "1987/1988",
+      "date_type": "made (estimate)",
+      "place": "Jyväskylä",
+      "description_en": "Object record, not a dated photograph. Straw himmeli made in Jyväskylä around 1987–88 and used as a Christmas decoration from 1988 to 2022. Built from 7 cm straws, starting from one piece and growing until each side has five; 47 cm high.",
+      "attribution_photo_fi": "Kuva: Suhonen, Sirpa, kuvaaja / Keski-Suomen museo. Finna: https://finna.fi/Record/ksm.169512498060200. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi."
+    },
+    {
+      "id": "tmk.161008550028100",
+      "image_index": 0,
+      "title": "joulukoriste; joulukuusen koriste",
+      "record_url": "https://finna.fi/Record/tmk.161008550028100",
+      "image_url": "https://finna.fi/Cover/Show?source=Solr&id=tmk.161008550028100&index=0&size=master",
+      "rights": {
+        "copyright": "CC BY 4.0",
+        "link": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+        "rightsHolders": [
+          {
+            "name": "Turun kaupunginmuseo"
+          }
+        ],
+        "description": [
+          "Kuvaa käytettäessä on mainittava tekijä ja/tai valokuvaaja sekä aineistosta vastaava organisaatio."
+        ]
+      },
+      "license_conditions": "Attribution required",
+      "queries": [
+        "himmeli",
+        "jouluhimmeli",
+        "olkihimmeli",
+        "himmelit"
+      ],
+      "year": null,
+      "authors": {
+        "primary": [],
+        "secondary": [],
+        "corporate": []
+      },
+      "institutions": [
+        {
+          "value": "Turun kaupunginmuseo",
+          "translated": "Turun kaupunginmuseo"
+        }
+      ],
+      "summary": [
+        "fyysinen kuvaus: Luonnonvärisestä oljesta tehty neliö, josta riippuu kolme rengasta. Koristeina tumman punaisia kangaspaloja."
+      ],
+      "subjects": [
+        [
+          "joulu"
+        ],
+        [
+          "joulukoristeet"
+        ],
+        [
+          "himmelit"
+        ],
+        [
+          "olkityöt"
+        ]
+      ],
+      "events": {
+        "valmistus": [
+          {
+            "type": "valmistus",
+            "methods": [
+              "käsityö"
+            ],
+            "methodsExtended": [
+              {
+                "data": "käsityö"
+              }
+            ],
+            "materials": [],
+            "materialsExtended": [],
+            "places": [],
+            "actors": [],
+            "descriptions": []
+          }
+        ]
+      },
+      "key": "16d62ed939fe0f6d",
+      "local_file": "research/originals/16d62ed939fe0f6d.jpg",
+      "n": 189,
+      "output": "cutouts/himmeli_189.png",
+      "extraction": {
+        "n": 189,
+        "method": "gold",
+        "levels": [
+          12,
+          30
+        ],
+        "note": "Related geometric straw Christmas ornament with decorative rings.",
+        "min_component": 6,
+        "review": "Retained after visual inspection; original pixels and native resolution preserved."
+      },
+      "original_size": [
+        1621,
+        1359
+      ],
+      "output_size": [
+        1359,
+        1279
+      ],
+      "file": "himmeli_189.png",
+      "width": 1359,
+      "height": 1279,
+      "creator_credit": "",
+      "institution": "Turun kaupunginmuseo",
+      "source_url": "https://finna.fi/Record/tmk.161008550028100",
+      "license": "CC BY 4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+      "modification": "Background removed; cropped",
+      "notes": "Related geometric straw Christmas ornament with decorative rings.",
+      "attribution_fi": "Kuva: Turun kaupunginmuseo. Finna: https://finna.fi/Record/tmk.161008550028100. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi. Muokattu: tausta poistettu ja kuva rajattu.",
+      "sha256": "ac5fc3921047d640720ad47a7b43e8165394a0a54139ba915096b05ec92b19a7",
+      "collection": null,
+      "include": false,
+      "exclude_reason": "No date in the Finna record; catalogued as a Christmas-tree ornament, not a himmeli.",
+      "date": null,
+      "date_type": null,
+      "attribution_photo_fi": "Kuva: Turun kaupunginmuseo. Finna: https://finna.fi/Record/tmk.161008550028100. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi."
+    },
+    {
+      "id": "siiri.urn:nbn:fi-vapriikkihttp%3A%2F%2Fmuseosiiri.tampere.fi%3A8080%2FVALOKUVA%2Fcontent%2FSIR_EXEC%2Fimages%2Fprimary%2F20090907%2F12523071955890.jpg",
+      "image_index": 0,
+      "title": "Himmelinäyttely Amurin Helmessä",
+      "record_url": "https://finna.fi/Record/siiri.urn%3Anbn%3Afi-vapriikkihttp%253A%252F%252Fmuseosiiri.tampere.fi%253A8080%252FVALOKUVA%252Fcontent%252FSIR_EXEC%252Fimages%252Fprimary%252F20090907%252F12523071955890.jpg",
+      "image_url": "https://finna.fi/Cover/Show?source=Solr&id=siiri.urn%3Anbn%3Afi-vapriikkihttp%253A%252F%252Fmuseosiiri.tampere.fi%253A8080%252FVALOKUVA%252Fcontent%252FSIR_EXEC%252Fimages%252Fprimary%252F20090907%252F12523071955890.jpg&index=0&size=master",
+      "rights": {
+        "copyright": "CC BY 4.0",
+        "link": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+        "description": [
+          "Vapriikin kuva-arkiston Finna-palvelussa julkaistuja kuvia voi käyttää vapaasti. Kuvan käyttäjällä on vastuu mm. tekijänoikeuksien ja yksityisyyden suojan kunnioittamisesta. Esimerkiksi henkilökuvien käyttö markkinoinnissa ja/tai mainonnassa on kielletty ilman kuvassa olevan henkilön suostumusta. Kuvan yhteydessä on mainittava Vapriikin kuva-arkisto ja kuvaaja (jos tiedossa). Palvelussa olevista kuvista osa on pieniresoluutioisia. Jos ladattavan tiedoston ominaisuudet eivät ole riittävät, ota yhteyttä Vapriikin kuva-arkistoon: kuva-arkisto@tampere.fi"
+        ]
+      },
+      "license_conditions": "Attribution required",
+      "queries": [
+        "himmeli",
+        "himmelit"
+      ],
+      "year": "2006",
+      "authors": {
+        "primary": {
+          "Reetta Tervakangas, valokuvaaja": {
+            "role": [
+              "-"
+            ]
+          }
+        },
+        "secondary": [],
+        "corporate": []
+      },
+      "institutions": [
+        {
+          "value": "Vapriikin kuva-arkisto",
+          "translated": "Vapriikin kuva-arkisto"
+        }
+      ],
+      "summary": [],
+      "subjects": [
+        [
+          "dokumenttikuvat"
+        ],
+        [
+          "arkistokuva"
+        ],
+        [
+          "museot"
+        ],
+        [
+          "kahvilat"
+        ],
+        [
+          "näyttelyt"
+        ]
+      ],
+      "events": {
+        "valmistus": [
+          {
+            "type": "valmistus",
+            "date": "2006-12-05",
+            "methods": [],
+            "methodsExtended": [],
+            "materials": [],
+            "materialsExtended": [],
+            "places": [
+              "Amuri, Satakunnankatu, Tampere, Suomi"
+            ],
+            "actors": [
+              {
+                "name": "Reetta Tervakangas",
+                "role": "valokuvaaja"
+              }
+            ],
+            "descriptions": []
+          }
+        ]
+      },
+      "key": "f5b6478f965d918a",
+      "local_file": "research/originals/f5b6478f965d918a.jpg",
+      "n": 168,
+      "output": "cutouts/himmeli_168.png",
+      "extraction": {
+        "n": 168,
+        "box": [
+          0.5,
+          0.128,
+          0.825,
+          0.472
+        ],
+        "method": "warm",
+        "levels": [
+          3,
+          12
+        ],
+        "min_component": 20,
+        "kernel": 9,
+        "smooth": 0.7,
+        "polygon": [
+          [
+            0.43,
+            0
+          ],
+          [
+            0.53,
+            0
+          ],
+          [
+            0.56,
+            0.09
+          ],
+          [
+            0.89,
+            0.42
+          ],
+          [
+            0.89,
+            0.63
+          ],
+          [
+            1,
+            0.81
+          ],
+          [
+            0.96,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            0.8
+          ],
+          [
+            0.13,
+            0.61
+          ],
+          [
+            0.13,
+            0.42
+          ]
+        ],
+        "review": "Retained after visual inspection; original pixels and native resolution preserved."
+      },
+      "original_size": [
+        2912,
+        4368
+      ],
+      "output_size": [
+        957,
+        1519
+      ],
+      "file": "himmeli_168.png",
+      "width": 957,
+      "height": 1519,
+      "creator_credit": "Reetta Tervakangas, valokuvaaja",
+      "institution": "Vapriikin kuva-arkisto",
+      "source_url": "https://finna.fi/Record/siiri.urn%3Anbn%3Afi-vapriikkihttp%253A%252F%252Fmuseosiiri.tampere.fi%253A8080%252FVALOKUVA%252Fcontent%252FSIR_EXEC%252Fimages%252Fprimary%252F20090907%252F12523071955890.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+      "modification": "Background removed; cropped",
+      "notes": "",
+      "attribution_fi": "Kuva: Reetta Tervakangas, valokuvaaja / Vapriikin kuva-arkisto. Finna: https://finna.fi/Record/siiri.urn%3Anbn%3Afi-vapriikkihttp%253A%252F%252Fmuseosiiri.tampere.fi%253A8080%252FVALOKUVA%252Fcontent%252FSIR_EXEC%252Fimages%252Fprimary%252F20090907%252F12523071955890.jpg. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi. Muokattu: tausta poistettu ja kuva rajattu.",
+      "sha256": "05ad13babd9e8d97cee972bfe5686194e3125b3d55b0b7d0dee11330f9e472dd",
+      "collection": null,
+      "include": true,
+      "date": "2006-12-05",
+      "date_type": "photographed",
+      "place": "Tampere, Amuri, Satakunnankatu",
+      "attribution_photo_fi": "Kuva: Reetta Tervakangas, valokuvaaja / Vapriikin kuva-arkisto. Finna: https://finna.fi/Record/siiri.urn%3Anbn%3Afi-vapriikkihttp%253A%252F%252Fmuseosiiri.tampere.fi%253A8080%252FVALOKUVA%252Fcontent%252FSIR_EXEC%252Fimages%252Fprimary%252F20090907%252F12523071955890.jpg. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi."
+    },
+    {
+      "id": "siiri.urn:nbn:fi-vapriikkihttp%3A%2F%2Fmuseosiiri.tampere.fi%3A8080%2FVALOKUVA%2Fcontent%2FSIR_EXEC%2Fimages%2Fprimary%2F20090907%2F12523066437790.jpg",
+      "image_index": 0,
+      "title": "Himmelinäyttely Amurin Helmessä",
+      "record_url": "https://finna.fi/Record/siiri.urn%3Anbn%3Afi-vapriikkihttp%253A%252F%252Fmuseosiiri.tampere.fi%253A8080%252FVALOKUVA%252Fcontent%252FSIR_EXEC%252Fimages%252Fprimary%252F20090907%252F12523066437790.jpg",
+      "image_url": "https://finna.fi/Cover/Show?source=Solr&id=siiri.urn%3Anbn%3Afi-vapriikkihttp%253A%252F%252Fmuseosiiri.tampere.fi%253A8080%252FVALOKUVA%252Fcontent%252FSIR_EXEC%252Fimages%252Fprimary%252F20090907%252F12523066437790.jpg&index=0&size=master",
+      "rights": {
+        "copyright": "CC BY 4.0",
+        "link": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+        "description": [
+          "Vapriikin kuva-arkiston Finna-palvelussa julkaistuja kuvia voi käyttää vapaasti. Kuvan käyttäjällä on vastuu mm. tekijänoikeuksien ja yksityisyyden suojan kunnioittamisesta. Esimerkiksi henkilökuvien käyttö markkinoinnissa ja/tai mainonnassa on kielletty ilman kuvassa olevan henkilön suostumusta. Kuvan yhteydessä on mainittava Vapriikin kuva-arkisto ja kuvaaja (jos tiedossa). Palvelussa olevista kuvista osa on pieniresoluutioisia. Jos ladattavan tiedoston ominaisuudet eivät ole riittävät, ota yhteyttä Vapriikin kuva-arkistoon: kuva-arkisto@tampere.fi"
+        ]
+      },
+      "license_conditions": "Attribution required",
+      "queries": [
+        "himmeli",
+        "himmelit"
+      ],
+      "year": "2006",
+      "authors": {
+        "primary": {
+          "Reetta Tervakangas, valokuvaaja": {
+            "role": [
+              "-"
+            ]
+          }
+        },
+        "secondary": [],
+        "corporate": []
+      },
+      "institutions": [
+        {
+          "value": "Vapriikin kuva-arkisto",
+          "translated": "Vapriikin kuva-arkisto"
+        }
+      ],
+      "summary": [],
+      "subjects": [
+        [
+          "arkistokuva"
+        ],
+        [
+          "dokumenttikuvat"
+        ],
+        [
+          "kahvilat"
+        ],
+        [
+          "näyttelyt"
+        ],
+        [
+          "museot"
+        ]
+      ],
+      "events": {
+        "valmistus": [
+          {
+            "type": "valmistus",
+            "date": "2006-12-29",
+            "methods": [],
+            "methodsExtended": [],
+            "materials": [],
+            "materialsExtended": [],
+            "places": [
+              "Amuri, Satakunnankatu, Tampere, Suomi"
+            ],
+            "actors": [
+              {
+                "name": "Reetta Tervakangas",
+                "role": "valokuvaaja"
+              }
+            ],
+            "descriptions": []
+          }
+        ]
+      },
+      "key": "43a4c5b2a2d9c227",
+      "local_file": "research/originals/43a4c5b2a2d9c227.jpg",
+      "n": 175,
+      "output": "cutouts/himmeli_175.png",
+      "extraction": {
+        "n": 175,
+        "box": [
+          0.55,
+          0.058,
+          0.82,
+          0.752
+        ],
+        "method": "warm",
+        "levels": [
+          3,
+          12
+        ],
+        "min_component": 15,
+        "kernel": 9,
+        "smooth": 0.7,
+        "review": "Retained after visual inspection; original pixels and native resolution preserved."
+      },
+      "original_size": [
+        2912,
+        4368
+      ],
+      "output_size": [
+        802,
+        3042
+      ],
+      "file": "himmeli_175.png",
+      "width": 802,
+      "height": 3042,
+      "creator_credit": "Reetta Tervakangas, valokuvaaja",
+      "institution": "Vapriikin kuva-arkisto",
+      "source_url": "https://finna.fi/Record/siiri.urn%3Anbn%3Afi-vapriikkihttp%253A%252F%252Fmuseosiiri.tampere.fi%253A8080%252FVALOKUVA%252Fcontent%252FSIR_EXEC%252Fimages%252Fprimary%252F20090907%252F12523066437790.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+      "modification": "Background removed; cropped",
+      "notes": "",
+      "attribution_fi": "Kuva: Reetta Tervakangas, valokuvaaja / Vapriikin kuva-arkisto. Finna: https://finna.fi/Record/siiri.urn%3Anbn%3Afi-vapriikkihttp%253A%252F%252Fmuseosiiri.tampere.fi%253A8080%252FVALOKUVA%252Fcontent%252FSIR_EXEC%252Fimages%252Fprimary%252F20090907%252F12523066437790.jpg. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi. Muokattu: tausta poistettu ja kuva rajattu.",
+      "sha256": "4632560b1e1df8c98d4605adedf512533e210e36f857b5f645b560a217a27c21",
+      "collection": null,
+      "include": true,
+      "date": "2006-12-29",
+      "date_type": "photographed",
+      "place": "Tampere, Amuri, Satakunnankatu",
+      "attribution_photo_fi": "Kuva: Reetta Tervakangas, valokuvaaja / Vapriikin kuva-arkisto. Finna: https://finna.fi/Record/siiri.urn%3Anbn%3Afi-vapriikkihttp%253A%252F%252Fmuseosiiri.tampere.fi%253A8080%252FVALOKUVA%252Fcontent%252FSIR_EXEC%252Fimages%252Fprimary%252F20090907%252F12523066437790.jpg. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi."
+    },
+    {
+      "id": "museovirasto.ce76f35a-fd1a-4045-b2fb-c04b9e164155",
+      "image_index": 0,
+      "title": "Helka Mäkelä tarkastelee sisarensa tekemää himmeliä",
+      "record_url": "https://finna.fi/Record/museovirasto.ce76f35a-fd1a-4045-b2fb-c04b9e164155",
+      "image_url": "https://finna.fi/Cover/Show?source=Solr&id=museovirasto.ce76f35a-fd1a-4045-b2fb-c04b9e164155&index=0&size=master",
+      "rights": {
+        "copyright": "CC BY 4.0",
+        "link": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+        "description": [
+          "Tiedostoa voi käyttää vapaasti myös kaupallisesti. Tiedoston yhteydessä on mainittava tekijä ja/tai kuvaaja sekä kokoelman ja organisaation nimi. \n\nKäyttöohjeet:\n\nAineiston käyttäjä vastaa tekijänoikeuksien ja yksityisyyden suojan kunnioittamisesta. Henkilökuvien käyttö markkinoinnissa ja mainonnassa on kielletty ilman kuvassa olevan henkilön suostumusta. Käyttäjä vastaa lupien hankkimisesta tiedostoissa esiintyvien henkilöiden, teosten ja tavaramerkkien osalta.\n\nMuseovirasto pyrkii julkaisemansa tiedon oikeellisuuteen, mutta käyttäjä vastaa, että tiedot ovat oikein. Kokoelmiin liittyviä tietoja on kirjattu 1800-luvulta lähtien, joten joukossa voi olla virheitä tai sanoja ja ilmaisuja, joita ei nykyään pidetä hyväksyttävinä. Museovirasto ei hyväksy rasismia eikä syrjintää. \n\nKäyttäjä vastaa käyttötarkoituksen mukaisesta tiedostonkäsittelystä. Muokkauksista on hyvän tavan mukaisesti mainittava kuvan käytön yhteydessä. Jos ladattavan tiedoston ominaisuudet eivät ole riittävät tai jos huomaatte virheitä aineistoihin liittyvissä tiedoissa, pyydämme ottamaan yhteyttä Museoviraston lupa- ja kokoelmapalveluun (https://asiointi.museovirasto.fi/). Kaikkien aineistojen yhteydessä ei ole julkaistu siihen liittyvää tiedostoa.\n\nTeksti: Digitoituun aineistoon on mahdollista kohdistaa sanahakuja konekirjoitettujen aineistojen osalta, sillä tekstille on tehty digitoinnin yhteydessä optinen tekstintunnistus (OCR). Tekstintunnistukseen sisältyy aina virhemarginaali, joka kannattaa huomioida tutkittaessa digitoituja aineistoja sanahakujen avulla. Tekstintunnistus saattaa jättää tunnistamatta sanoja esimerkiksi alkuperäisen aineiston laadun tai fonttityyppien vuoksi.\n\n3D: FINNA-palvelussa on julkaistu 3D mallista verkkoesittämiseen soveltuva kevennetty versio."
+        ]
+      },
+      "license_conditions": "Attribution required",
+      "queries": [
+        "himmeli",
+        "himmelit"
+      ],
+      "year": "1936",
+      "authors": {
+        "primary": {
+          "Yli-Vakkuri, Yrjö, kuvaaja": {
+            "role": [
+              "-"
+            ]
+          }
+        },
+        "secondary": [],
+        "corporate": []
+      },
+      "institutions": [
+        {
+          "value": "Museovirasto",
+          "translated": "Museovirasto"
+        }
+      ],
+      "summary": [
+        "mustavalkoinen"
+      ],
+      "subjects": [
+        [
+          "lapset (6 -12 vuotta)"
+        ],
+        [
+          "himmelit"
+        ],
+        [
+          "Mäkelä, Helka"
+        ],
+        [
+          "Eurooppa, Pohjoismaat, Suomi, Etelä-Pohjanmaa, Kauhajoki"
+        ]
+      ],
+      "events": {
+        "valmistus": [
+          {
+            "type": "valmistus",
+            "date": "valmistusaika 1936",
+            "methods": [],
+            "methodsExtended": [],
+            "materials": [
+              "pohjamateriaali: lasi",
+              "base material: lasi",
+              "bottenmaterial: lasi"
+            ],
+            "materialsExtended": [
+              {
+                "data": "pohjamateriaali: lasi"
+              }
+            ],
+            "places": [],
+            "actors": [
+              {
+                "name": "Yli-Vakkuri, Yrjö",
+                "role": "kuvaaja"
+              }
+            ],
+            "descriptions": []
+          }
+        ]
+      },
+      "key": "b88fd2eec87ac5b1",
+      "local_file": "research/originals/b88fd2eec87ac5b1.jpg",
+      "n": 184,
+      "output": "cutouts/himmeli_184.png",
+      "extraction": {
+        "n": 184,
+        "box": [
+          0.1,
+          0,
+          0.84,
+          0.54
+        ],
+        "method": "light",
+        "levels": [
+          18,
+          50
+        ],
+        "polygon": [
+          [
+            0.48,
+            0
+          ],
+          [
+            0.98,
+            0.49
+          ],
+          [
+            0.68,
+            0.78
+          ],
+          [
+            0.55,
+            1
+          ],
+          [
+            0.43,
+            0.95
+          ],
+          [
+            0.42,
+            0.77
+          ],
+          [
+            0.29,
+            0.73
+          ],
+          [
+            0.01,
+            0.54
+          ]
+        ],
+        "exclude": [
+          [
+            [
+              0.29,
+              0.73
+            ],
+            [
+              0.44,
+              0.72
+            ],
+            [
+              0.46,
+              0.86
+            ],
+            [
+              0.32,
+              0.9
+            ]
+          ]
+        ],
+        "note": "Small hand-occluded section is left transparent.",
+        "review": "Retained after visual inspection; original pixels and native resolution preserved."
+      },
+      "original_size": [
+        2183,
+        3000
+      ],
+      "output_size": [
+        1552,
+        1571
+      ],
+      "file": "himmeli_184.png",
+      "width": 1552,
+      "height": 1571,
+      "creator_credit": "Yli-Vakkuri, Yrjö, kuvaaja",
+      "institution": "Museovirasto",
+      "source_url": "https://finna.fi/Record/museovirasto.ce76f35a-fd1a-4045-b2fb-c04b9e164155",
+      "license": "CC BY 4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+      "modification": "Background removed; cropped",
+      "notes": "Small hand-occluded section is left transparent.",
+      "attribution_fi": "Kuva: Yli-Vakkuri, Yrjö, kuvaaja / Kansatieteen kuvakokoelma (Yrjö Yli-Vakkurin kokoelma) / Museovirasto. Finna: https://finna.fi/Record/museovirasto.ce76f35a-fd1a-4045-b2fb-c04b9e164155. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi. Muokattu: tausta poistettu ja kuva rajattu.",
+      "sha256": "062a03162944c17db77c38100a23a6771f15b55dc8ff59a14a705891b700a2d0",
+      "collection": "Kansatieteen kuvakokoelma (Yrjö Yli-Vakkurin kokoelma)",
+      "include": true,
+      "finna_identifier": "KK6536:119",
+      "date": "1936",
+      "date_type": "photographed",
+      "place": "Kauhajoki",
+      "description_en": "Glass-plate negative, 12 × 9 cm.",
+      "attribution_photo_fi": "Kuva: Yli-Vakkuri, Yrjö, kuvaaja / Kansatieteen kuvakokoelma (Yrjö Yli-Vakkurin kokoelma) / Museovirasto. Finna: https://finna.fi/Record/museovirasto.ce76f35a-fd1a-4045-b2fb-c04b9e164155. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi."
+    },
+    {
+      "id": "museovirasto.CCC5EEAA424CA557CB4079E6750D6B01",
+      "image_index": 0,
+      "title": "Fiskars-yhtiön ylläpitämä tupa",
+      "record_url": "https://finna.fi/Record/museovirasto.CCC5EEAA424CA557CB4079E6750D6B01",
+      "image_url": "https://finna.fi/Cover/Show?source=Solr&id=museovirasto.CCC5EEAA424CA557CB4079E6750D6B01&index=0&size=master",
+      "rights": {
+        "copyright": "CC BY 4.0",
+        "link": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+        "description": [
+          "Tiedostoa voi käyttää vapaasti myös kaupallisesti. Tiedoston yhteydessä on mainittava tekijä ja/tai kuvaaja sekä kokoelman ja organisaation nimi. \n\nKäyttöohjeet:\n\nAineiston käyttäjä vastaa tekijänoikeuksien ja yksityisyyden suojan kunnioittamisesta. Henkilökuvien käyttö markkinoinnissa ja mainonnassa on kielletty ilman kuvassa olevan henkilön suostumusta. Käyttäjä vastaa lupien hankkimisesta tiedostoissa esiintyvien henkilöiden, teosten ja tavaramerkkien osalta.\n\nMuseovirasto pyrkii julkaisemansa tiedon oikeellisuuteen, mutta käyttäjä vastaa, että tiedot ovat oikein. Kokoelmiin liittyviä tietoja on kirjattu 1800-luvulta lähtien, joten joukossa voi olla virheitä tai sanoja ja ilmaisuja, joita ei nykyään pidetä hyväksyttävinä. Museovirasto ei hyväksy rasismia eikä syrjintää. \n\nKäyttäjä vastaa käyttötarkoituksen mukaisesta tiedostonkäsittelystä. Muokkauksista on hyvän tavan mukaisesti mainittava kuvan käytön yhteydessä. Jos ladattavan tiedoston ominaisuudet eivät ole riittävät tai jos huomaatte virheitä aineistoihin liittyvissä tiedoissa, pyydämme ottamaan yhteyttä Museoviraston lupa- ja kokoelmapalveluun (https://asiointi.museovirasto.fi/). Kaikkien aineistojen yhteydessä ei ole julkaistu siihen liittyvää tiedostoa.\n\nTeksti: Digitoituun aineistoon on mahdollista kohdistaa sanahakuja konekirjoitettujen aineistojen osalta, sillä tekstille on tehty digitoinnin yhteydessä optinen tekstintunnistus (OCR). Tekstintunnistukseen sisältyy aina virhemarginaali, joka kannattaa huomioida tutkittaessa digitoituja aineistoja sanahakujen avulla. Tekstintunnistus saattaa jättää tunnistamatta sanoja esimerkiksi alkuperäisen aineiston laadun tai fonttityyppien vuoksi.\n\n3D: FINNA-palvelussa on julkaistu 3D mallista verkkoesittämiseen soveltuva kevennetty versio."
+        ]
+      },
+      "license_conditions": "Attribution required",
+      "queries": [
+        "himmeli",
+        "himmelit"
+      ],
+      "year": null,
+      "authors": {
+        "primary": [],
+        "secondary": [],
+        "corporate": []
+      },
+      "institutions": [
+        {
+          "value": "Museovirasto",
+          "translated": "Museovirasto"
+        }
+      ],
+      "summary": [
+        "fyysinen kuvaus: vaaka"
+      ],
+      "subjects": [
+        [
+          "tuvat"
+        ],
+        [
+          "interiöörit"
+        ],
+        [
+          "himmelit"
+        ],
+        [
+          "Suomi, Kisko, Haapaniemi, Kisko, Haapaniemi"
+        ]
+      ],
+      "events": [],
+      "key": "c739ffa7a396aea4",
+      "local_file": "research/originals/c739ffa7a396aea4.jpg",
+      "n": 188,
+      "output": "cutouts/himmeli_188_left.png",
+      "extraction": {
+        "n": 188,
+        "box": [
+          0.053,
+          0.03,
+          0.225,
+          0.31
+        ],
+        "method": "light",
+        "levels": [
+          14,
+          42
+        ],
+        "part": "left",
+        "polygon": [
+          [
+            0.48,
+            0
+          ],
+          [
+            1,
+            0.52
+          ],
+          [
+            0.75,
+            0.64
+          ],
+          [
+            0.55,
+            1
+          ],
+          [
+            0.3,
+            0.75
+          ],
+          [
+            0,
+            0.44
+          ]
+        ],
+        "review": "Retained after visual inspection; original pixels and native resolution preserved."
+      },
+      "original_size": [
+        1200,
+        743
+      ],
+      "output_size": [
+        210,
+        219
+      ],
+      "file": "himmeli_188_left.png",
+      "width": 210,
+      "height": 219,
+      "creator_credit": "",
+      "institution": "Museovirasto",
+      "source_url": "https://finna.fi/Record/museovirasto.CCC5EEAA424CA557CB4079E6750D6B01",
+      "license": "CC BY 4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+      "modification": "Background removed; cropped",
+      "notes": "Left-hand ornament extracted; small source detail, best used at modest display size.",
+      "attribution_fi": "Kuva: Kansatieteen kuvakokoelma / Museovirasto. Finna: https://finna.fi/Record/museovirasto.CCC5EEAA424CA557CB4079E6750D6B01. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi. Muokattu: tausta poistettu ja kuva rajattu.",
+      "sha256": "0cce23c12421ccaed3cd1777ebd62d66f55bcd95ffdaebb98cd37376dbe1337f",
+      "collection": "Kansatieteen kuvakokoelma",
+      "include": false,
+      "exclude_reason": "No date in the Finna record.",
+      "finna_identifier": "KK2330:2",
+      "date": null,
+      "date_type": null,
+      "attribution_photo_fi": "Kuva: Kansatieteen kuvakokoelma / Museovirasto. Finna: https://finna.fi/Record/museovirasto.CCC5EEAA424CA557CB4079E6750D6B01. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi."
+    },
+    {
+      "id": "museovirasto.EEFC563143EE34C86B3B68BADE486A4B",
+      "image_index": 0,
+      "title": "pirttipöytä",
+      "record_url": "https://finna.fi/Record/museovirasto.EEFC563143EE34C86B3B68BADE486A4B",
+      "image_url": "https://finna.fi/Cover/Show?source=Solr&id=museovirasto.EEFC563143EE34C86B3B68BADE486A4B&index=0&size=master",
+      "rights": {
+        "copyright": "CC BY 4.0",
+        "link": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+        "description": [
+          "Tiedostoa voi käyttää vapaasti myös kaupallisesti. Tiedoston yhteydessä on mainittava tekijä ja/tai kuvaaja sekä kokoelman ja organisaation nimi. \n\nKäyttöohjeet:\n\nAineiston käyttäjä vastaa tekijänoikeuksien ja yksityisyyden suojan kunnioittamisesta. Henkilökuvien käyttö markkinoinnissa ja mainonnassa on kielletty ilman kuvassa olevan henkilön suostumusta. Käyttäjä vastaa lupien hankkimisesta tiedostoissa esiintyvien henkilöiden, teosten ja tavaramerkkien osalta.\n\nMuseovirasto pyrkii julkaisemansa tiedon oikeellisuuteen, mutta käyttäjä vastaa, että tiedot ovat oikein. Kokoelmiin liittyviä tietoja on kirjattu 1800-luvulta lähtien, joten joukossa voi olla virheitä tai sanoja ja ilmaisuja, joita ei nykyään pidetä hyväksyttävinä. Museovirasto ei hyväksy rasismia eikä syrjintää. \n\nKäyttäjä vastaa käyttötarkoituksen mukaisesta tiedostonkäsittelystä. Muokkauksista on hyvän tavan mukaisesti mainittava kuvan käytön yhteydessä. Jos ladattavan tiedoston ominaisuudet eivät ole riittävät tai jos huomaatte virheitä aineistoihin liittyvissä tiedoissa, pyydämme ottamaan yhteyttä Museoviraston lupa- ja kokoelmapalveluun (https://asiointi.museovirasto.fi/). Kaikkien aineistojen yhteydessä ei ole julkaistu siihen liittyvää tiedostoa.\n\nTeksti: Digitoituun aineistoon on mahdollista kohdistaa sanahakuja konekirjoitettujen aineistojen osalta, sillä tekstille on tehty digitoinnin yhteydessä optinen tekstintunnistus (OCR). Tekstintunnistukseen sisältyy aina virhemarginaali, joka kannattaa huomioida tutkittaessa digitoituja aineistoja sanahakujen avulla. Tekstintunnistus saattaa jättää tunnistamatta sanoja esimerkiksi alkuperäisen aineiston laadun tai fonttityyppien vuoksi.\n\n3D: FINNA-palvelussa on julkaistu 3D mallista verkkoesittämiseen soveltuva kevennetty versio."
+        ]
+      },
+      "license_conditions": "Attribution required",
+      "queries": [
+        "himmeli",
+        "himmelit"
+      ],
+      "year": null,
+      "authors": {
+        "primary": {
+          "Bonin, Volker von, kuvaaja": {
+            "role": [
+              "-"
+            ]
+          }
+        },
+        "secondary": [],
+        "corporate": []
+      },
+      "institutions": [
+        {
+          "value": "Museovirasto",
+          "translated": "Museovirasto"
+        }
+      ],
+      "summary": [
+        "fyysinen kuvaus: vaaka"
+      ],
+      "subjects": [
+        [
+          "kattaukset"
+        ],
+        [
+          "kynttilät"
+        ],
+        [
+          "pöydät"
+        ],
+        [
+          "ryijyt"
+        ],
+        [
+          "himmelit"
+        ],
+        [
+          "päreet"
+        ]
+      ],
+      "events": {
+        "valmistus": [
+          {
+            "type": "valmistus",
+            "methods": [],
+            "methodsExtended": [],
+            "materials": [],
+            "materialsExtended": [],
+            "places": [],
+            "actors": [
+              {
+                "name": "Bonin, Volker von",
+                "role": "kuvaaja"
+              }
+            ],
+            "descriptions": []
+          }
+        ]
+      },
+      "key": "436e1490970e5307",
+      "local_file": "research/originals/436e1490970e5307.jpg",
+      "n": 190,
+      "output": "cutouts/himmeli_190.png",
+      "extraction": {
+        "n": 190,
+        "box": [
+          0.425,
+          0.085,
+          0.655,
+          0.48
+        ],
+        "method": "light",
+        "levels": [
+          27,
+          65
+        ],
+        "polygon": [
+          [
+            0.48,
+            0
+          ],
+          [
+            0.64,
+            0.15
+          ],
+          [
+            0.96,
+            0.29
+          ],
+          [
+            1,
+            0.55
+          ],
+          [
+            0.76,
+            0.71
+          ],
+          [
+            0.52,
+            1
+          ],
+          [
+            0.23,
+            0.81
+          ],
+          [
+            0,
+            0.52
+          ]
+        ],
+        "min_component": 15,
+        "review": "Retained after visual inspection; original pixels and native resolution preserved."
+      },
+      "original_size": [
+        1200,
+        875
+      ],
+      "output_size": [
+        289,
+        359
+      ],
+      "file": "himmeli_190.png",
+      "width": 289,
+      "height": 359,
+      "creator_credit": "Bonin, Volker von, kuvaaja",
+      "institution": "Museovirasto",
+      "source_url": "https://finna.fi/Record/museovirasto.EEFC563143EE34C86B3B68BADE486A4B",
+      "license": "CC BY 4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+      "modification": "Background removed; cropped",
+      "notes": "",
+      "attribution_fi": "Kuva: Bonin, Volker von, kuvaaja / Historian kuvakokoelma / Museovirasto. Finna: https://finna.fi/Record/museovirasto.EEFC563143EE34C86B3B68BADE486A4B. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi. Muokattu: tausta poistettu ja kuva rajattu.",
+      "sha256": "5017d604ec1cc5b761029f1eaba931cb823a6e6d58f73515aceefa3a6f9e4e4b",
+      "collection": "Historian kuvakokoelma",
+      "include": false,
+      "exclude_reason": "No date in the Finna record (colour slide).",
+      "finna_identifier": "HK7137:1246",
+      "date": null,
+      "date_type": null,
+      "attribution_photo_fi": "Kuva: Bonin, Volker von, kuvaaja / Historian kuvakokoelma / Museovirasto. Finna: https://finna.fi/Record/museovirasto.EEFC563143EE34C86B3B68BADE486A4B. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi."
+    },
+    {
+      "id": "hkm.6124FDCC-11D8-4A6B-A298-59751E156284",
+      "image_index": 0,
+      "title": "Taidekäsityömyymälä",
+      "record_url": "https://finna.fi/Record/hkm.6124FDCC-11D8-4A6B-A298-59751E156284",
+      "image_url": "https://finna.fi/Cover/Show?source=Solr&id=hkm.6124FDCC-11D8-4A6B-A298-59751E156284&index=0&size=master",
+      "rights": {
+        "copyright": "CC BY 4.0",
+        "link": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+        "description": [
+          "CC BY 4.0 -merkinnällä varustetut kuvat ovat vapaasti ladattavissa ja käytettävissä, kunhan mainitset kuvaajan/tekijän nimen (jos tiedossa) ja Helsingin kaupunginmuseon.\n\nKuvan käyttäjällä on vastuu tekijänoikeuksien ja yksityisyyden suojan kunnioittamisesta. Esimerkiksi henkilökuvien käyttö markkinoinnissa ja/tai mainonnassa on kielletty ilman kuvassa olevan henkilön suostumusta. Tarkemmat lisenssiehdot löytyvät Creative Commons -lisenssisivulta."
+        ]
+      },
+      "license_conditions": "Attribution required",
+      "queries": [
+        "himmeli",
+        "jouluhimmeli",
+        "olkihimmeli",
+        "himmelit"
+      ],
+      "year": "1976",
+      "authors": {
+        "primary": {
+          "Rista, Eeva, valokuvaaja": {
+            "role": [
+              "-"
+            ]
+          }
+        },
+        "secondary": [],
+        "corporate": []
+      },
+      "institutions": [
+        {
+          "value": "HKM Valokuva",
+          "translated": "HKM Valokuva"
+        }
+      ],
+      "summary": [
+        "sisällön kuvaus: Taidekäsityömyymälä. Pöydällä joulukattaus olkihimmeleineen ja puukippoineen."
+      ],
+      "subjects": [
+        [
+          "myymälät"
+        ],
+        [
+          "taidekäsityö"
+        ],
+        [
+          "kattaus"
+        ],
+        [
+          "pöytäliinat"
+        ],
+        [
+          "koristeet"
+        ],
+        [
+          "joulukoristeet"
+        ],
+        [
+          "himmelit"
+        ]
+      ],
+      "events": {
+        "valmistus": [
+          {
+            "type": "valmistus",
+            "date": "kuvausaika 197612",
+            "methods": [],
+            "methodsExtended": [],
+            "materials": [
+              "materiaali, filmi",
+              "material: filmi",
+              "material: filmi"
+            ],
+            "materialsExtended": [
+              {
+                "data": "materiaali, filmi"
+              }
+            ],
+            "places": [],
+            "actors": [
+              {
+                "name": "Rista, Eeva",
+                "role": "valokuvaaja",
+                "id": "https://isni.org/isni/0000000484909827"
+              }
+            ],
+            "descriptions": []
+          }
+        ]
+      },
+      "key": "bf73832543304f96",
+      "local_file": "research/originals/bf73832543304f96.jpg",
+      "n": 206,
+      "output": "cutouts/himmeli_206.png",
+      "extraction": {
+        "n": 206,
+        "box": [
+          0.28,
+          0.04,
+          0.75,
+          0.34
+        ],
+        "method": "light",
+        "levels": [
+          22,
+          52
+        ],
+        "polygon": [
+          [
+            0.5,
+            0
+          ],
+          [
+            1,
+            0.64
+          ],
+          [
+            0.9,
+            1
+          ],
+          [
+            0.12,
+            1
+          ],
+          [
+            0,
+            0.64
+          ]
+        ],
+        "min_component": 20,
+        "review": "Retained after visual inspection; original pixels and native resolution preserved."
+      },
+      "original_size": [
+        1280,
+        1920
+      ],
+      "output_size": [
+        612,
+        565
+      ],
+      "file": "himmeli_206.png",
+      "width": 612,
+      "height": 565,
+      "creator_credit": "Rista, Eeva, valokuvaaja",
+      "institution": "Helsingin kaupunginmuseo",
+      "source_url": "https://finna.fi/Record/hkm.6124FDCC-11D8-4A6B-A298-59751E156284",
+      "license": "CC BY 4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+      "modification": "Background removed; cropped",
+      "notes": "",
+      "attribution_fi": "Kuva: Rista, Eeva, valokuvaaja / Helsingin kaupunginmuseo. Finna: https://finna.fi/Record/hkm.6124FDCC-11D8-4A6B-A298-59751E156284. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi. Muokattu: tausta poistettu ja kuva rajattu.",
+      "sha256": "e1d32acfd6372ad7bdc42f05447ad5694376f8977947d20234cc14b93cccce0c",
+      "collection": null,
+      "include": true,
+      "date": "1976-12",
+      "date_type": "photographed",
+      "place": "Helsinki",
+      "attribution_photo_fi": "Kuva: Rista, Eeva, valokuvaaja / Helsingin kaupunginmuseo. Finna: https://finna.fi/Record/hkm.6124FDCC-11D8-4A6B-A298-59751E156284. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi."
+    },
+    {
+      "id": "hkm.CDE4655B-054F-455F-835D-FB8F028E3F06",
+      "image_index": 0,
+      "title": "Taidekäsityömyymälä",
+      "record_url": "https://finna.fi/Record/hkm.CDE4655B-054F-455F-835D-FB8F028E3F06",
+      "image_url": "https://finna.fi/Cover/Show?source=Solr&id=hkm.CDE4655B-054F-455F-835D-FB8F028E3F06&index=0&size=master",
+      "rights": {
+        "copyright": "CC BY 4.0",
+        "link": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+        "description": [
+          "CC BY 4.0 -merkinnällä varustetut kuvat ovat vapaasti ladattavissa ja käytettävissä, kunhan mainitset kuvaajan/tekijän nimen (jos tiedossa) ja Helsingin kaupunginmuseon.\n\nKuvan käyttäjällä on vastuu tekijänoikeuksien ja yksityisyyden suojan kunnioittamisesta. Esimerkiksi henkilökuvien käyttö markkinoinnissa ja/tai mainonnassa on kielletty ilman kuvassa olevan henkilön suostumusta. Tarkemmat lisenssiehdot löytyvät Creative Commons -lisenssisivulta."
+        ]
+      },
+      "license_conditions": "Attribution required",
+      "queries": [
+        "himmeli",
+        "jouluhimmeli",
+        "olkihimmeli",
+        "himmelit"
+      ],
+      "year": "1976",
+      "authors": {
+        "primary": {
+          "Rista, Eeva, valokuvaaja": {
+            "role": [
+              "-"
+            ]
+          }
+        },
+        "secondary": [],
+        "corporate": []
+      },
+      "institutions": [
+        {
+          "value": "HKM Valokuva",
+          "translated": "HKM Valokuva"
+        }
+      ],
+      "summary": [
+        "sisällön kuvaus: Taidekäsityömyymälä. Vasemmalla keramiikkaa. Oikealla olkihimmeli, taustalla asusteita ja tekstiilejä."
+      ],
+      "subjects": [
+        [
+          "myymälät"
+        ],
+        [
+          "taidekäsityö"
+        ],
+        [
+          "kattaus"
+        ],
+        [
+          "pöytäliinat"
+        ],
+        [
+          "koristeet"
+        ],
+        [
+          "joulukoristeet"
+        ],
+        [
+          "himmelit"
+        ],
+        [
+          "keramiikka"
+        ]
+      ],
+      "events": {
+        "valmistus": [
+          {
+            "type": "valmistus",
+            "date": "kuvausaika 197612",
+            "methods": [],
+            "methodsExtended": [],
+            "materials": [
+              "materiaali, filmi",
+              "material: filmi",
+              "material: filmi"
+            ],
+            "materialsExtended": [
+              {
+                "data": "materiaali, filmi"
+              }
+            ],
+            "places": [],
+            "actors": [
+              {
+                "name": "Rista, Eeva",
+                "role": "valokuvaaja",
+                "id": "https://isni.org/isni/0000000484909827"
+              }
+            ],
+            "descriptions": []
+          }
+        ]
+      },
+      "key": "f589751b950721d5",
+      "local_file": "research/originals/f589751b950721d5.jpg",
+      "n": 211,
+      "output": "cutouts/himmeli_211.png",
+      "extraction": {
+        "n": 211,
+        "box": [
+          0.68,
+          0.005,
+          0.96,
+          0.365
+        ],
+        "method": "light",
+        "levels": [
+          18,
+          48
+        ],
+        "polygon": [
+          [
+            0.5,
+            0
+          ],
+          [
+            1,
+            0.64
+          ],
+          [
+            0.9,
+            1
+          ],
+          [
+            0.12,
+            1
+          ],
+          [
+            0,
+            0.64
+          ]
+        ],
+        "review": "Retained after visual inspection; original pixels and native resolution preserved."
+      },
+      "original_size": [
+        1920,
+        1257
+      ],
+      "output_size": [
+        534,
+        461
+      ],
+      "file": "himmeli_211.png",
+      "width": 534,
+      "height": 461,
+      "creator_credit": "Rista, Eeva, valokuvaaja",
+      "institution": "Helsingin kaupunginmuseo",
+      "source_url": "https://finna.fi/Record/hkm.CDE4655B-054F-455F-835D-FB8F028E3F06",
+      "license": "CC BY 4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+      "modification": "Background removed; cropped",
+      "notes": "",
+      "attribution_fi": "Kuva: Rista, Eeva, valokuvaaja / Helsingin kaupunginmuseo. Finna: https://finna.fi/Record/hkm.CDE4655B-054F-455F-835D-FB8F028E3F06. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi. Muokattu: tausta poistettu ja kuva rajattu.",
+      "sha256": "0124676d2fe8836546a035fbf3861d7516705fd5fc7dcccf8b48db226daa699f",
+      "collection": null,
+      "include": true,
+      "date": "1976-12",
+      "date_type": "photographed",
+      "place": "Helsinki",
+      "attribution_photo_fi": "Kuva: Rista, Eeva, valokuvaaja / Helsingin kaupunginmuseo. Finna: https://finna.fi/Record/hkm.CDE4655B-054F-455F-835D-FB8F028E3F06. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi."
+    },
+    {
+      "id": "lappeenrannanmuseot.bd7102d6-f53e-46f7-898f-4ebf400773e4",
+      "image_index": 0,
+      "title": "Kotitalon navetan harjakaiset",
+      "record_url": "https://finna.fi/Record/lappeenrannanmuseot.bd7102d6-f53e-46f7-898f-4ebf400773e4",
+      "image_url": "https://finna.fi/Cover/Show?source=Solr&id=lappeenrannanmuseot.bd7102d6-f53e-46f7-898f-4ebf400773e4&index=0&size=large",
+      "rights": {
+        "copyright": "CC BY 4.0",
+        "link": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+        "description": [
+          "Tiedostoa voi käyttää vapaasti myös kaupallisesti. Kuvaa käytettäessä sen yhteyteen on merkittävä julkaisijaksi Etelä-Karjalan museo (kuvat ja esineet), Lappeenrannan taidemuseo (taideteokset), Kotkaniemen kotimuseo tai Honkakylän kauppamuseo sekä valokuvaajan nimi (jos tiedossa). Kuva on lisensoitu Creative Commons (CC BY 4.0) -lisenssillä. Käyttöohjeet: Käyttäjä vastaa tekijänoikeuksien ja yksityisyyden suojan kunnioittamisesta sekä siitä, että tiedot ovat oikein. Henkilökuvien käyttö markkinoinnissa ja mainonnassa on kielletty ilman kuvassa olevan henkilön suostumusta. Käyttäjä vastaa lupien hankkimisesta tiedostoissa esiintyvien henkilöiden, teosten ja tavaramerkkien osalta. Käyttäjä vastaa käyttötarkoituksen mukaisesta tiedostonkäsittelystä. Palvelun kuvat eivät ole painolaatuisia. Jos haluat ostaa painokelpoisen kuvan, ota yhteyttä museon kuva-arkistoon www.lappeenranta.fi/museot ja Kotkaniemen kotimuseon osalta info@kotkaniemi.fi"
+        ]
+      },
+      "license_conditions": "Attribution required",
+      "queries": [
+        "himmeli",
+        "himmelit"
+      ],
+      "year": "1965",
+      "authors": {
+        "primary": {
+          "Kosken Kuvaamo, valokuvaaja": {
+            "role": [
+              "-"
+            ]
+          }
+        },
+        "secondary": [],
+        "corporate": []
+      },
+      "institutions": [
+        {
+          "value": "ETELÄ-KARJALAN MUSEO",
+          "translated": "ETELÄ-KARJALAN MUSEO"
+        }
+      ],
+      "summary": [
+        "sisällön kuvaus: Karjalaisen kotitalon navetan harjakaisiin kokoontunut väkeä. Kotitalon tuvassa pöytien ääressä ihmisiä istumassa."
+      ],
+      "subjects": [
+        [
+          "himmelit"
+        ],
+        [
+          "räsymatot"
+        ],
+        [
+          "hirsitalot"
+        ],
+        [
+          "pöydät"
+        ],
+        [
+          "penkit"
+        ],
+        [
+          "seinäpenkit"
+        ],
+        [
+          "verhokapat"
+        ],
+        [
+          "salusiinit"
+        ],
+        [
+          "ikkunat"
+        ],
+        [
+          "kattovalaisimet"
+        ],
+        [
+          "seinäkellot"
+        ],
+        [
+          "tuolit"
+        ],
+        [
+          "naulakot"
+        ],
+        [
+          "kukkaruukut (ruukut)"
+        ],
+        [
+          "kukkivat ruukkukasvit"
+        ],
+        [
+          "Eurooppa, Pohjoismaat, Suomi, Etelä-Karjala, Imatra, Pässiniemi, Varpasaari"
+        ]
+      ],
+      "events": {
+        "valmistus": [
+          {
+            "type": "valmistus",
+            "methods": [],
+            "methodsExtended": [],
+            "materials": [],
+            "materialsExtended": [],
+            "places": [],
+            "actors": [
+              {
+                "name": "Kosken Kuvaamo",
+                "role": "valokuvaaja"
+              }
+            ],
+            "descriptions": []
+          }
+        ]
+      },
+      "key": "845a16d4f5257a9b",
+      "local_file": "research/originals/845a16d4f5257a9b.jpg",
+      "n": 257,
+      "output": "cutouts/himmeli_257.png",
+      "extraction": {
+        "n": 257,
+        "box": [
+          0.347,
+          0.029,
+          0.505,
+          0.28
+        ],
+        "method": "light",
+        "levels": [
+          13,
+          38
+        ],
+        "polygon": [
+          [
+            0.49,
+            0
+          ],
+          [
+            0.71,
+            0.12
+          ],
+          [
+            1,
+            0.65
+          ],
+          [
+            0.95,
+            0.94
+          ],
+          [
+            0.3,
+            1
+          ],
+          [
+            0.07,
+            0.75
+          ],
+          [
+            0,
+            0.47
+          ]
+        ],
+        "review": "Retained after visual inspection; original pixels and native resolution preserved."
+      },
+      "original_size": [
+        1200,
+        1190
+      ],
+      "output_size": [
+        198,
+        301
+      ],
+      "file": "himmeli_257.png",
+      "width": 198,
+      "height": 301,
+      "creator_credit": "Kosken Kuvaamo, valokuvaaja",
+      "institution": "Etelä-Karjalan museo",
+      "source_url": "https://finna.fi/Record/lappeenrannanmuseot.bd7102d6-f53e-46f7-898f-4ebf400773e4",
+      "license": "CC BY 4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+      "modification": "Background removed; cropped",
+      "notes": "Clean mask from a small ornament in a larger scene; use near native dimensions.",
+      "attribution_fi": "Kuva: Kosken Kuvaamo, valokuvaaja / Etelä-Karjalan museo. Finna: https://finna.fi/Record/lappeenrannanmuseot.bd7102d6-f53e-46f7-898f-4ebf400773e4. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi. Muokattu: tausta poistettu ja kuva rajattu.",
+      "sha256": "60044e9fea926e84a1f3d01ce2212219aa1041dbe8cdf96249208305155f7aa7",
+      "collection": null,
+      "include": true,
+      "date": "1965-08-06",
+      "date_type": "photographed",
+      "place": "Imatra, Pässiniemi, Varpasaari",
+      "attribution_photo_fi": "Kuva: Kosken Kuvaamo, valokuvaaja / Etelä-Karjalan museo. Finna: https://finna.fi/Record/lappeenrannanmuseot.bd7102d6-f53e-46f7-898f-4ebf400773e4. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi."
+    },
+    {
+      "id": "lappeenrannanmuseot.7a6a02e4-4e66-4265-95d6-408fe0fee277",
+      "image_index": 0,
+      "title": "Kotitalon navetan harjakaiset",
+      "record_url": "https://finna.fi/Record/lappeenrannanmuseot.7a6a02e4-4e66-4265-95d6-408fe0fee277",
+      "image_url": "https://finna.fi/Cover/Show?source=Solr&id=lappeenrannanmuseot.7a6a02e4-4e66-4265-95d6-408fe0fee277&index=0&size=large",
+      "rights": {
+        "copyright": "CC BY 4.0",
+        "link": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+        "description": [
+          "Tiedostoa voi käyttää vapaasti myös kaupallisesti. Kuvaa käytettäessä sen yhteyteen on merkittävä julkaisijaksi Etelä-Karjalan museo (kuvat ja esineet), Lappeenrannan taidemuseo (taideteokset), Kotkaniemen kotimuseo tai Honkakylän kauppamuseo sekä valokuvaajan nimi (jos tiedossa). Kuva on lisensoitu Creative Commons (CC BY 4.0) -lisenssillä. Käyttöohjeet: Käyttäjä vastaa tekijänoikeuksien ja yksityisyyden suojan kunnioittamisesta sekä siitä, että tiedot ovat oikein. Henkilökuvien käyttö markkinoinnissa ja mainonnassa on kielletty ilman kuvassa olevan henkilön suostumusta. Käyttäjä vastaa lupien hankkimisesta tiedostoissa esiintyvien henkilöiden, teosten ja tavaramerkkien osalta. Käyttäjä vastaa käyttötarkoituksen mukaisesta tiedostonkäsittelystä. Palvelun kuvat eivät ole painolaatuisia. Jos haluat ostaa painokelpoisen kuvan, ota yhteyttä museon kuva-arkistoon www.lappeenranta.fi/museot ja Kotkaniemen kotimuseon osalta info@kotkaniemi.fi"
+        ]
+      },
+      "license_conditions": "Attribution required",
+      "queries": [
+        "himmeli",
+        "himmelit"
+      ],
+      "year": "1965",
+      "authors": {
+        "primary": {
+          "Kosken Kuvaamo, valokuvaaja": {
+            "role": [
+              "-"
+            ]
+          }
+        },
+        "secondary": [],
+        "corporate": []
+      },
+      "institutions": [
+        {
+          "value": "ETELÄ-KARJALAN MUSEO",
+          "translated": "ETELÄ-KARJALAN MUSEO"
+        }
+      ],
+      "summary": [
+        "sisällön kuvaus: Karjalaisen kotitalon navetan harjakaisiin kokoontunut väkeä. Toinen vasemmalta kirjailija Hilja Valtonen. Täytetty hauki vitriinissä."
+      ],
+      "subjects": [
+        [
+          "himmelit"
+        ],
+        [
+          "räsymatot"
+        ],
+        [
+          "hirsitalot"
+        ],
+        [
+          "pöydät"
+        ],
+        [
+          "penkit"
+        ],
+        [
+          "seinäpenkit"
+        ],
+        [
+          "verhokapat"
+        ],
+        [
+          "salusiinit"
+        ],
+        [
+          "ikkunat"
+        ],
+        [
+          "kattovalaisimet"
+        ],
+        [
+          "seinäkellot"
+        ],
+        [
+          "tuolit"
+        ],
+        [
+          "naulakot"
+        ],
+        [
+          "kukkaruukut (ruukut)"
+        ],
+        [
+          "kukkivat ruukkukasvit"
+        ],
+        [
+          "Eurooppa, Pohjoismaat, Suomi, Etelä-Karjala, Imatra, Pässiniemi, Varpasaari"
+        ]
+      ],
+      "events": {
+        "valmistus": [
+          {
+            "type": "valmistus",
+            "methods": [],
+            "methodsExtended": [],
+            "materials": [],
+            "materialsExtended": [],
+            "places": [],
+            "actors": [
+              {
+                "name": "Kosken Kuvaamo",
+                "role": "valokuvaaja"
+              }
+            ],
+            "descriptions": []
+          }
+        ]
+      },
+      "key": "1a63985d5e768e10",
+      "local_file": "research/originals/1a63985d5e768e10.jpg",
+      "n": 258,
+      "output": "cutouts/himmeli_258.png",
+      "extraction": {
+        "n": 258,
+        "box": [
+          0.18,
+          0.012,
+          0.39,
+          0.3
+        ],
+        "method": "light",
+        "levels": [
+          15,
+          40
+        ],
+        "polygon": [
+          [
+            0.48,
+            0
+          ],
+          [
+            0.85,
+            0.32
+          ],
+          [
+            1,
+            0.59
+          ],
+          [
+            0.86,
+            0.89
+          ],
+          [
+            0.59,
+            1
+          ],
+          [
+            0.05,
+            0.89
+          ],
+          [
+            0,
+            0.49
+          ]
+        ],
+        "review": "Retained after visual inspection; original pixels and native resolution preserved."
+      },
+      "original_size": [
+        1200,
+        1185
+      ],
+      "output_size": [
+        263,
+        342
+      ],
+      "file": "himmeli_258.png",
+      "width": 263,
+      "height": 342,
+      "creator_credit": "Kosken Kuvaamo, valokuvaaja",
+      "institution": "Etelä-Karjalan museo",
+      "source_url": "https://finna.fi/Record/lappeenrannanmuseot.7a6a02e4-4e66-4265-95d6-408fe0fee277",
+      "license": "CC BY 4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+      "modification": "Background removed; cropped",
+      "notes": "Clean mask from a small ornament in a larger scene; use near native dimensions.",
+      "attribution_fi": "Kuva: Kosken Kuvaamo, valokuvaaja / Etelä-Karjalan museo. Finna: https://finna.fi/Record/lappeenrannanmuseot.7a6a02e4-4e66-4265-95d6-408fe0fee277. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi. Muokattu: tausta poistettu ja kuva rajattu.",
+      "sha256": "4fa10445a8f1d29634bd08af1da893a200c6f4c19423274c2416842e84fdb12b",
+      "collection": null,
+      "include": true,
+      "date": "1965-08-06",
+      "date_type": "photographed",
+      "place": "Imatra, Pässiniemi, Varpasaari",
+      "description_en": "Second from the left is the writer Hilja Valtonen; a stuffed pike sits in a display case.",
+      "attribution_photo_fi": "Kuva: Kosken Kuvaamo, valokuvaaja / Etelä-Karjalan museo. Finna: https://finna.fi/Record/lappeenrannanmuseot.7a6a02e4-4e66-4265-95d6-408fe0fee277. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi."
+    },
+    {
+      "id": "sls.SLS+240_SLS+240_8",
+      "image_index": 1,
+      "title": "SLS 240_8 Julkronor från gården Anttila i Borgå, ... (1913)",
+      "record_url": "https://finna.fi/Record/sls.SLS%2B240_SLS%2B240_8",
+      "image_url": "https://finna.fi/Cover/Show?source=Solr&id=sls.SLS%2B240_SLS%2B240_8&index=1&size=large",
+      "rights": {
+        "copyright": "CC BY 4.0",
+        "link": "http://creativecommons.org/licenses/by/4.0/deed.fi"
+      },
+      "license_conditions": "Attribution required",
+      "queries": [
+        "himmeli",
+        "jouluhimmeli",
+        "himmelit"
+      ],
+      "year": "1913",
+      "authors": {
+        "primary": {
+          "Fotografier av livets högtider, årets fester, byggnadsskick och hushållsarbete": {
+            "role": [
+              "-"
+            ]
+          },
+          "Gabriel Nikander": {
+            "role": [
+              "-"
+            ]
+          }
+        },
+        "secondary": [],
+        "corporate": []
+      },
+      "institutions": [
+        {
+          "value": "SLS",
+          "translated": "Svenska litteratursällskapet i Finland"
+        }
+      ],
+      "summary": [],
+      "subjects": [
+        [
+          "korstecken"
+        ],
+        [
+          "takfåglar"
+        ],
+        [
+          "julkronor"
+        ],
+        [
+          "julprydnader"
+        ],
+        [
+          "böcker"
+        ],
+        [
+          "folktro"
+        ],
+        [
+          "museer"
+        ],
+        [
+          "halmmobiler"
+        ]
+      ],
+      "events": null,
+      "key": "fb6e8397332f8afc",
+      "local_file": "research/originals/fb6e8397332f8afc.jpg",
+      "n": 299,
+      "output": "cutouts/himmeli_299_left.png",
+      "extraction": {
+        "n": 299,
+        "box": [
+          0.24,
+          0.255,
+          0.55,
+          0.84
+        ],
+        "method": "detail",
+        "levels": [
+          10,
+          28
+        ],
+        "part": "left",
+        "polygon": [
+          [
+            0.45,
+            0
+          ],
+          [
+            0.62,
+            0
+          ],
+          [
+            0.98,
+            0.43
+          ],
+          [
+            0.69,
+            0.67
+          ],
+          [
+            0.7,
+            0.89
+          ],
+          [
+            0.54,
+            1
+          ],
+          [
+            0.33,
+            0.9
+          ],
+          [
+            0.32,
+            0.68
+          ],
+          [
+            0,
+            0.47
+          ],
+          [
+            0,
+            0.3
+          ]
+        ],
+        "kernel": 15,
+        "smooth": 1.1,
+        "min_component": 35,
+        "review": "Retained after visual inspection; original pixels and native resolution preserved."
+      },
+      "original_size": [
+        4000,
+        2916
+      ],
+      "output_size": [
+        1204,
+        1721
+      ],
+      "file": "himmeli_299_left.png",
+      "width": 1204,
+      "height": 1721,
+      "creator_credit": "Gabriel Nikander",
+      "institution": "Svenska litteratursällskapet i Finland",
+      "source_url": "https://finna.fi/Record/sls.SLS%2B240_SLS%2B240_8",
+      "license": "CC BY 4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+      "modification": "Background removed; cropped",
+      "notes": "Left-hand ornament; a few very faint historic straw details remain faint.",
+      "attribution_fi": "Kuva: Gabriel Nikander / Svenska litteratursällskapet i Finland. Finna: https://finna.fi/Record/sls.SLS%2B240_SLS%2B240_8. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi. Muokattu: tausta poistettu ja kuva rajattu.",
+      "sha256": "6184f21f9e1314c417e2a4d6c17a0d245257e8b63eaa7383b5e3e239affc0b8c",
+      "collection": null,
+      "include": true,
+      "date": "1913-12",
+      "date_type": "photographed (Christmas 1913)",
+      "place": "Porvoo (Borgå), Teissala",
+      "description_en": "Christmas crowns from the Anttila farm in Porvoo, photographed in Teissala at Christmas 1913, with a roof bird from Strömsberg and a board with a cross ornament from a door in Liljendal, Eskilom. The objects are now in the Porvoo museum.",
+      "image_index_note": "Changed from 2 to 1: the cutout's source size (4000×2916) matches the print; image 2 is the back of the card. Open image_url to confirm.",
+      "attribution_photo_fi": "Kuva: Gabriel Nikander / Svenska litteratursällskapet i Finland. Finna: https://finna.fi/Record/sls.SLS%2B240_SLS%2B240_8. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi."
+    },
+    {
+      "id": "sls.SLS+240_SLS+240_57",
+      "image_index": 1,
+      "title": "SLS 240_57 Julbord i Ed. (1914)",
+      "record_url": "https://finna.fi/Record/sls.SLS%2B240_SLS%2B240_57",
+      "image_url": "https://finna.fi/Cover/Show?source=Solr&id=sls.SLS%2B240_SLS%2B240_57&index=1&size=large",
+      "rights": {
+        "copyright": "CC BY 4.0",
+        "link": "http://creativecommons.org/licenses/by/4.0/deed.fi"
+      },
+      "license_conditions": "Attribution required",
+      "queries": [
+        "himmeli",
+        "jouluhimmeli",
+        "olkihimmeli",
+        "himmelit"
+      ],
+      "year": "1914",
+      "authors": {
+        "primary": {
+          "Fotografier av livets högtider, årets fester, byggnadsskick och hushållsarbete": {
+            "role": [
+              "-"
+            ]
+          },
+          "Gabriel Nikander": {
+            "role": [
+              "-"
+            ]
+          }
+        },
+        "secondary": [],
+        "corporate": []
+      },
+      "institutions": [
+        {
+          "value": "SLS",
+          "translated": "Svenska litteratursällskapet i Finland"
+        }
+      ],
+      "summary": [],
+      "subjects": [
+        [
+          "julbockar"
+        ],
+        [
+          "julmat"
+        ],
+        [
+          "julhögar"
+        ],
+        [
+          "laggkärl"
+        ],
+        [
+          "julljus"
+        ],
+        [
+          "julkronor"
+        ],
+        [
+          "julfirande"
+        ],
+        [
+          "jul"
+        ],
+        [
+          "bulle"
+        ],
+        [
+          "bröd"
+        ],
+        [
+          "folktro"
+        ],
+        [
+          "får"
+        ],
+        [
+          "öl"
+        ],
+        [
+          "halmarbeten"
+        ],
+        [
+          "interiörer"
+        ],
+        [
+          "måltider"
+        ],
+        [
+          "halmmobiler"
+        ],
+        [
+          "bord"
+        ]
+      ],
+      "events": null,
+      "key": "22d8c68c2295474a",
+      "local_file": "research/originals/22d8c68c2295474a.jpg",
+      "n": 307,
+      "output": "cutouts/himmeli_307.png",
+      "extraction": {
+        "n": 307,
+        "box": [
+          0.355,
+          0.035,
+          0.575,
+          0.34
+        ],
+        "method": "light",
+        "levels": [
+          18,
+          40
+        ],
+        "polygon": [
+          [
+            0.35,
+            0
+          ],
+          [
+            0.53,
+            0
+          ],
+          [
+            1,
+            0.28
+          ],
+          [
+            0.96,
+            0.5
+          ],
+          [
+            0.75,
+            0.74
+          ],
+          [
+            0.7,
+            0.96
+          ],
+          [
+            0.5,
+            1
+          ],
+          [
+            0.3,
+            0.82
+          ],
+          [
+            0,
+            0.72
+          ],
+          [
+            0,
+            0.43
+          ],
+          [
+            0.18,
+            0.2
+          ]
+        ],
+        "quality": "limited_detail",
+        "min_component": 120,
+        "smooth": 0.7,
+        "review": "Retained after visual inspection; original pixels and native resolution preserved."
+      },
+      "original_size": [
+        4000,
+        2805
+      ],
+      "output_size": [
+        806,
+        767
+      ],
+      "file": "himmeli_307.png",
+      "width": 806,
+      "height": 767,
+      "creator_credit": "Gabriel Nikander",
+      "institution": "Svenska litteratursällskapet i Finland",
+      "source_url": "https://finna.fi/Record/sls.SLS%2B240_SLS%2B240_57",
+      "license": "CC BY 4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+      "modification": "Background removed; cropped",
+      "notes": "",
+      "attribution_fi": "Kuva: Gabriel Nikander / Svenska litteratursällskapet i Finland. Finna: https://finna.fi/Record/sls.SLS%2B240_SLS%2B240_57. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi. Muokattu: tausta poistettu ja kuva rajattu.",
+      "sha256": "e1ba33246cdb28e93eb0aa7a135d60102cb84ae7984d53d29ba7b83ef40eca2c",
+      "collection": null,
+      "include": true,
+      "date": "1914",
+      "date_type": "photographed",
+      "place": "Porvoo (Borgå), Sondby",
+      "title_full": "SLS 240_57 Julbord i Ed. Karlssons julstuga (1914)",
+      "description_en": "A Christmas table in Ed. Karlsson's Christmas room. The buns are laid out in the newer style; on the left is a leg of mutton with a knife. Behind the table, on the master's bench, stands a wooden 'julbisin' figure, used in Pellinge and sprinkled with beer now and then over the holiday. The crown (himmeli) is wired in place so it cannot turn.",
+      "image_index_note": "Changed from 2 to 1: the cutout's source size (4000×2805) matches the print; image 2 is the back of the card. Open image_url to confirm.",
+      "attribution_photo_fi": "Kuva: Gabriel Nikander / Svenska litteratursällskapet i Finland. Finna: https://finna.fi/Record/sls.SLS%2B240_SLS%2B240_57. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi."
+    },
+    {
+      "id": "museovirasto.0A82A723594212E35CC28664531C268B",
+      "image_index": 0,
+      "title": "Ritva Kyytinen ihailemassa himmeliä",
+      "record_url": "https://finna.fi/Record/museovirasto.0A82A723594212E35CC28664531C268B",
+      "image_url": "https://finna.fi/Cover/Show?source=Solr&id=museovirasto.0A82A723594212E35CC28664531C268B&index=0&size=master",
+      "rights": {
+        "copyright": "CC BY 4.0",
+        "link": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+        "description": [
+          "Tiedostoa voi käyttää vapaasti myös kaupallisesti. Tiedoston yhteydessä on mainittava tekijä ja/tai kuvaaja sekä kokoelman ja organisaation nimi. \n\nKäyttöohjeet:\n\nAineiston käyttäjä vastaa tekijänoikeuksien ja yksityisyyden suojan kunnioittamisesta. Henkilökuvien käyttö markkinoinnissa ja mainonnassa on kielletty ilman kuvassa olevan henkilön suostumusta. Käyttäjä vastaa lupien hankkimisesta tiedostoissa esiintyvien henkilöiden, teosten ja tavaramerkkien osalta.\n\nMuseovirasto pyrkii julkaisemansa tiedon oikeellisuuteen, mutta käyttäjä vastaa, että tiedot ovat oikein. Kokoelmiin liittyviä tietoja on kirjattu 1800-luvulta lähtien, joten joukossa voi olla virheitä tai sanoja ja ilmaisuja, joita ei nykyään pidetä hyväksyttävinä. Museovirasto ei hyväksy rasismia eikä syrjintää. \n\nKäyttäjä vastaa käyttötarkoituksen mukaisesta tiedostonkäsittelystä. Muokkauksista on hyvän tavan mukaisesti mainittava kuvan käytön yhteydessä. Jos ladattavan tiedoston ominaisuudet eivät ole riittävät tai jos huomaatte virheitä aineistoihin liittyvissä tiedoissa, pyydämme ottamaan yhteyttä Museoviraston lupa- ja kokoelmapalveluun (https://asiointi.museovirasto.fi/). Kaikkien aineistojen yhteydessä ei ole julkaistu siihen liittyvää tiedostoa.\n\nTeksti: Digitoituun aineistoon on mahdollista kohdistaa sanahakuja konekirjoitettujen aineistojen osalta, sillä tekstille on tehty digitoinnin yhteydessä optinen tekstintunnistus (OCR). Tekstintunnistukseen sisältyy aina virhemarginaali, joka kannattaa huomioida tutkittaessa digitoituja aineistoja sanahakujen avulla. Tekstintunnistus saattaa jättää tunnistamatta sanoja esimerkiksi alkuperäisen aineiston laadun tai fonttityyppien vuoksi.\n\n3D: FINNA-palvelussa on julkaistu 3D mallista verkkoesittämiseen soveltuva kevennetty versio."
+        ]
+      },
+      "license_conditions": "Attribution required",
+      "queries": [
+        "himmeli",
+        "jouluhimmeli",
+        "himmelit"
+      ],
+      "year": "1960",
+      "authors": {
+        "primary": {
+          "Kyytinen, Pekka, kuvaaja": {
+            "role": [
+              "-"
+            ]
+          }
+        },
+        "secondary": [],
+        "corporate": []
+      },
+      "institutions": [
+        {
+          "value": "Museovirasto",
+          "translated": "Museovirasto"
+        }
+      ],
+      "summary": [
+        "mustavalkoinen"
+      ],
+      "subjects": [
+        [
+          "tytöt"
+        ],
+        [
+          "himmelit"
+        ],
+        [
+          "joulu"
+        ],
+        [
+          "Kyytinen, Ritva"
+        ],
+        [
+          "Suomi, Helsinki, Helsinki"
+        ]
+      ],
+      "events": {
+        "valmistus": [
+          {
+            "type": "valmistus",
+            "date": "valmistusaika 1960-1969, valmistusaika 1960-luku",
+            "methods": [],
+            "methodsExtended": [],
+            "materials": [],
+            "materialsExtended": [],
+            "places": [
+              "Suomi, Helsinki"
+            ],
+            "actors": [
+              {
+                "name": "Kyytinen, Pekka",
+                "role": "kuvaaja"
+              }
+            ],
+            "descriptions": []
+          }
+        ]
+      },
+      "key": "579eee526e951540",
+      "local_file": "research/originals/579eee526e951540.jpg",
+      "n": 174,
+      "output": "cutouts/himmeli_174.png",
+      "extraction": {
+        "n": 174,
+        "method": "detail",
+        "box": [
+          0.35,
+          0.105,
+          0.89,
+          0.73
+        ],
+        "levels": [
+          10,
+          35
+        ],
+        "kernel": 13,
+        "polygon": [
+          [
+            0.4629629629629629,
+            0.0
+          ],
+          [
+            0.5185185185185185,
+            0.0
+          ],
+          [
+            0.6851851851851851,
+            0.12
+          ],
+          [
+            0.8333333333333334,
+            0.23200000000000004
+          ],
+          [
+            0.851851851851852,
+            0.296
+          ],
+          [
+            0.9814814814814815,
+            0.328
+          ],
+          [
+            0.9814814814814815,
+            0.44000000000000006
+          ],
+          [
+            0.8703703703703702,
+            0.52
+          ],
+          [
+            0.8703703703703702,
+            0.664
+          ],
+          [
+            0.7777777777777778,
+            0.68
+          ],
+          [
+            0.7592592592592593,
+            0.536
+          ],
+          [
+            0.5555555555555556,
+            0.744
+          ],
+          [
+            0.6851851851851851,
+            0.808
+          ],
+          [
+            0.6851851851851851,
+            0.9200000000000002
+          ],
+          [
+            0.6111111111111112,
+            1.0
+          ],
+          [
+            0.4629629629629629,
+            1.0
+          ],
+          [
+            0.37037037037037046,
+            0.9359999999999999
+          ],
+          [
+            0.3518518518518519,
+            0.8240000000000001
+          ],
+          [
+            0.4259259259259259,
+            0.76
+          ],
+          [
+            0.3518518518518519,
+            0.68
+          ],
+          [
+            0.2777777777777778,
+            0.6960000000000001
+          ],
+          [
+            0.2222222222222222,
+            0.6960000000000001
+          ],
+          [
+            0.2222222222222222,
+            0.616
+          ],
+          [
+            0.18518518518518523,
+            0.5680000000000001
+          ],
+          [
+            0.1666666666666667,
+            0.504
+          ],
+          [
+            0.018518518518518535,
+            0.52
+          ],
+          [
+            0.0,
+            0.34400000000000003
+          ],
+          [
+            0.14814814814814817,
+            0.296
+          ],
+          [
+            0.14814814814814817,
+            0.24800000000000005
+          ],
+          [
+            0.3333333333333334,
+            0.15200000000000002
+          ]
+        ],
+        "review": "Retained after visual inspection; original pixels and native resolution preserved."
+      },
+      "original_size": [
+        1200,
+        1196
+      ],
+      "output_size": [
+        635,
+        763
+      ],
+      "file": "himmeli_174.png",
+      "width": 635,
+      "height": 763,
+      "creator_credit": "Kyytinen, Pekka, kuvaaja",
+      "institution": "Museovirasto",
+      "source_url": "https://finna.fi/Record/museovirasto.0A82A723594212E35CC28664531C268B",
+      "license": "CC BY 4.0",
+      "license_url": "http://creativecommons.org/licenses/by/4.0/deed.fi",
+      "modification": "Background removed; cropped",
+      "notes": "",
+      "attribution_fi": "Kuva: Kyytinen, Pekka, kuvaaja / Kansatieteen kuvakokoelma (Pekka Kyytisen kokoelma) / Museovirasto. Finna: https://finna.fi/Record/museovirasto.0A82A723594212E35CC28664531C268B. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi. Muokattu: tausta poistettu ja kuva rajattu.",
+      "sha256": "0e704308165a17ae4ce7bd5f413c9a0cb994ffaa2458100f89f65c60ab089af4",
+      "collection": "Kansatieteen kuvakokoelma (Pekka Kyytisen kokoelma)",
+      "include": true,
+      "date": "1960/1969",
+      "date_type": "photographed",
+      "place": "Helsinki",
+      "attribution_photo_fi": "Kuva: Kyytinen, Pekka, kuvaaja / Kansatieteen kuvakokoelma (Pekka Kyytisen kokoelma) / Museovirasto. Finna: https://finna.fi/Record/museovirasto.0A82A723594212E35CC28664531C268B. CC BY 4.0: http://creativecommons.org/licenses/by/4.0/deed.fi."
+    }
+  ],
+  "corrected_at": "2026-12-16",
+  "corrections_note": "Dates, places, institutions, collections and descriptions checked against the Finna record pages. Records with no date are kept but marked include=false."
+}
