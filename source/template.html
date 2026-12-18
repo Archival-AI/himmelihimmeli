@@ -169,15 +169,19 @@ const modal = document.getElementById('modal'), dlg = document.getElementById('d
 let cur = null, idx = 0, mode = 'photo', lastFocus = null;
 
 function overlay(i) {
-  const W = i.o[0], Hh = i.o[1], b = i.box || [0, 0, 1, 1];
-  const bx = b[0] * W, by = b[1] * Hh, bw = (b[2] - b[0]) * W, bh = (b[3] - b[1]) * Hh;
-  const poly = i.poly ? i.poly.map(p => (bx + p[0] * bw).toFixed(1) + ',' + (by + p[1] * bh).toFixed(1)).join(' ') : '';
-  return `<svg viewBox="0 0 ${W} ${Hh}" preserveAspectRatio="none" aria-hidden="true">${i.box ? `<rect class="bx" x="${bx}" y="${by}" width="${bw}" height="${bh}"/>` : ''}${poly ? `<polygon class="ol" pathLength="1" points="${poly}"/>` : ''}</svg>`;
+  const W = i.o[0], Hh = i.o[1];
+  const shape = (box, pts) => {
+    const b = box || [0, 0, 1, 1], bx = b[0] * W, by = b[1] * Hh, bw = (b[2] - b[0]) * W, bh = (b[3] - b[1]) * Hh;
+    const poly = pts ? pts.map(p => (bx + p[0] * bw).toFixed(1) + ',' + (by + p[1] * bh).toFixed(1)).join(' ') : '';
+    return `${box ? `<rect class="bx" x="${bx}" y="${by}" width="${bw}" height="${bh}"/>` : ''}${poly ? `<polygon class="ol" pathLength="1" points="${poly}"/>` : ''}`;
+  };
+  return `<svg viewBox="0 0 ${W} ${Hh}" preserveAspectRatio="none" aria-hidden="true">${shape(i.box, i.poly)}${(i.more || []).map(m => shape(m.box, m.poly)).join('')}</svg>`;
 }
 
 function render() {
   const g = cur, i = g.items[idx], n = g.items.length;
-  const area = i.box ? Math.max(1, Math.round((i.box[2] - i.box[0]) * (i.box[3] - i.box[1]) * 100)) : null;
+  const boxes = i.box ? [i.box, ...(i.more || []).map(m => m.box)] : [];
+  const area = boxes.length ? Math.max(1, Math.round(boxes.reduce((a, b) => a + (b[2] - b[0]) * (b[3] - b[1]), 0) * 100)) : null;
   const media = mode === 'photo'
     ? `<div class="pw" style="--r:${i.o[0] / i.o[1]}"><img src="photos/${esc(i.k)}.jpg" alt="${esc('Archive photograph: ' + i.t)}">${overlay(i)}</div>`
     : `<img class="cut" src="cutouts/${esc(i.f)}" alt="${esc('Himmeli cut out from the photograph “' + i.t + '”')}">`;
@@ -193,13 +197,12 @@ function render() {
       <h2 id="ptitle">${esc(g.en)}</h2>
       <p class="pplace">${esc([g.place, i.inst].filter(Boolean).join(' · '))}</p>
       <p>${esc(g.note)}</p>${i.note ? `<p class="inote">${esc(i.note)}</p>` : ''}
-      <p style="color:var(--mute);font-size:14px">${area ? `The himmeli takes up about ${area}% of the original photograph (outlined).` : 'The himmeli is the subject of the photograph.'}</p>
+      <p style="color:var(--mute);font-size:14px">${area ? `The ${boxes.length > 1 ? boxes.length + ' himmelis take' : 'himmeli takes'} up about ${area}% of the original photograph (outlined).` : 'The himmeli is the subject of the photograph.'}</p>
       <dl>
         <dt>Original title</dt><dd>${esc(i.t)}</dd>
         <dt>Photographer</dt><dd>${esc(i.by || 'Not recorded')}</dd>
         <dt>Institution</dt><dd>${esc(i.inst)}</dd>
         <dt>Date</dt><dd>${esc(i.d)}</dd>
-        <dt>Found with</dt><dd>${esc(i.q.join(', '))}</dd>
       </dl>
       <a class="rec" href="${esc(i.rec)}" target="_blank" rel="noopener">Open the record on Finna</a>
       <p class="credit">${esc(i.attr)}</p>

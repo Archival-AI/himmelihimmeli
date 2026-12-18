@@ -50,6 +50,13 @@ G = [
       files=["himmeli_168.png", "himmeli_175.png"]),
 ]
 
+# Further himmelis in the same photograph that the extraction left out: box and polygon as in the manifest
+EXTRA = {
+ "himmeli_299_left.png": [dict(box=[0.555, 0.285, 0.85, 0.8],
+    polygon=[[0.475, 0], [0.508, 0], [0.83, 0.3], [1, 0.515], [0.83, 0.69], [0.56, 0.65], [0.66, 0.806], [0.525, 1],
+             [0.458, 1], [0.288, 0.825], [0.424, 0.65], [0.119, 0.709], [0, 0.495], [0.186, 0.3]])],
+}
+
 def r3(p): return [[round(a, 3), round(b, 3)] for a, b in p]
 
 out, shown = [], 0
@@ -65,7 +72,8 @@ for g in G:
             f=f, k=im["key"], t=im.get("title_full") or im["title"], by=im["creator_credit"],
             inst=im["institution"] + (f" · {im['collection']}" if im.get("collection") else ""),
             rec=im["record_url"], d=show_date(im), o=im["original_size"], box=ex.get("box"),
-            poly=r3(ex["polygon"]) if ex.get("polygon") else None, q=im.get("queries", []),
+            poly=r3(ex["polygon"]) if ex.get("polygon") else None,
+            more=[dict(box=e["box"], poly=r3(e["polygon"])) for e in EXTRA.get(f, [])],
             attr=im["attribution_photo_fi"], note=im.get("description_en", ""),
         ))
     if items:
